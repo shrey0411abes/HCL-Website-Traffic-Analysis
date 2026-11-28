@@ -1,0 +1,69 @@
+table daily_website_traffic
+	lineageTag: f662919b-32d5-49b7-b115-33206da0602b
+
+	column traffic_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8facc2cf-b721-4b38-a197-34421fc04817
+		summarizeBy: none
+		sourceColumn: traffic_date
+
+		variation Variation
+			isDefault
+			relationship: 364478c7-d4e7-4207-9afe-2e446e92dd9e
+			defaultHierarchy: LocalDateTable_3ebedba0-a257-458f-87f2-00c74660e810.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column total_events
+		dataType: int64
+		formatString: 0
+		lineageTag: d3cd9246-6dec-40e4-880f-5f7850a93159
+		summarizeBy: sum
+		sourceColumn: total_events
+
+		annotation SummarizationSetBy = Automatic
+
+	column unique_users
+		dataType: int64
+		formatString: 0
+		lineageTag: 3f98ef82-c3e5-4264-ba66-06462b77837b
+		summarizeBy: sum
+		sourceColumn: unique_users
+
+		annotation SummarizationSetBy = Automatic
+
+	column page_views
+		dataType: int64
+		formatString: 0
+		lineageTag: 159b2515-24f8-40d6-b7ea-3a51c1ea1697
+		summarizeBy: sum
+		sourceColumn: page_views
+
+		annotation SummarizationSetBy = Automatic
+
+	column unique_sessions
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b8fd6fa-57d8-4fcd-8a12-fbd9ab4515be
+		summarizeBy: sum
+		sourceColumn: unique_sessions
+
+		annotation SummarizationSetBy = Automatic
+
+	partition daily_website_traffic = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\shrey\Downloads\daily_website_traffic.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"traffic_date", type date}, {"total_events", Int64.Type}, {"unique_users", Int64.Type}, {"page_views", Int64.Type}, {"unique_sessions", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

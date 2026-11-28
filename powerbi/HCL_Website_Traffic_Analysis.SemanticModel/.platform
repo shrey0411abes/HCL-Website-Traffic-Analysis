@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "HCL_Website_Traffic_Analysis"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ffde0dfd-f581-402e-abe7-91578b39726a"
+  }
+}

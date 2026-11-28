@@ -1,0 +1,10 @@
+relationship 364478c7-d4e7-4207-9afe-2e446e92dd9e
+	joinOnDateBehavior: datePartOnly
+	fromColumn: daily_website_traffic.traffic_date
+	toColumn: LocalDateTable_3ebedba0-a257-458f-87f2-00c74660e810.Date
+
+relationship 72d69729-d39d-4559-bb4d-68ebe40f0a93
+	joinOnDateBehavior: datePartOnly
+	fromColumn: event_level_sample.event_date
+	toColumn: LocalDateTable_c0dbc8c4-7570-4fc9-a70c-ae1842be6673.Date
+

@@ -1,0 +1,211 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "10bc001131b4e699ced0",
+  "position": {
+    "x": 10.761884990658086,
+    "y": 0,
+    "z": 0,
+    "height": 1079.7757940626946,
+    "width": 1908.4409383433672,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "daily_website_traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "traffic_date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Year"
+                }
+              },
+              "queryRef": "daily_website_traffic.traffic_date.Variation.Date Hierarchy.Year",
+              "nativeQueryRef": "traffic_date Year",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "daily_website_traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "traffic_date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Quarter"
+                }
+              },
+              "queryRef": "daily_website_traffic.traffic_date.Variation.Date Hierarchy.Quarter",
+              "nativeQueryRef": "traffic_date Quarter",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "daily_website_traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "traffic_date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Month"
+                }
+              },
+              "queryRef": "daily_website_traffic.traffic_date.Variation.Date Hierarchy.Month",
+              "nativeQueryRef": "traffic_date Month",
+              "active": true
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "daily_website_traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "traffic_date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Day"
+                }
+              },
+              "queryRef": "daily_website_traffic.traffic_date.Variation.Date Hierarchy.Day",
+              "nativeQueryRef": "traffic_date Day",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": []
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "daily_website_traffic"
+                        }
+                      },
+                      "Property": "page_views"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(daily_website_traffic.page_views)",
+              "nativeQueryRef": "Sum of page_views"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "daily_website_traffic"
+                        }
+                      },
+                      "Property": "total_events"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(daily_website_traffic.total_events)",
+              "nativeQueryRef": "Sum of total_events"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "daily_website_traffic"
+                        }
+                      },
+                      "Property": "unique_sessions"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(daily_website_traffic.unique_sessions)",
+              "nativeQueryRef": "Sum of unique_sessions"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "daily_website_traffic"
+                        }
+                      },
+                      "Property": "unique_users"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(daily_website_traffic.unique_users)",
+              "nativeQueryRef": "Sum of unique_users"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

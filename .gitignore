@@ -1,0 +1,37 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# VS Code
+.vscode/
+
+# Power BI temporary files
+**/Cache.abf
+**/DataModelSchema
+**/DataModel
+**/localSettings.json
+**/temp/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Power BI cache and duplicate backup
+**/.pbi/
+powerbi/HCL_Website_Traffic_Analysis_Backup.pbix

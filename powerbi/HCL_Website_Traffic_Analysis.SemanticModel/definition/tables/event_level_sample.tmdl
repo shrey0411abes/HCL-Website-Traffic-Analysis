@@ -1,0 +1,95 @@
+table event_level_sample
+	lineageTag: 83b8ac4d-deea-4082-acb2-af23a779c668
+
+	column event_timestamp
+		dataType: int64
+		formatString: 0
+		lineageTag: 27d0c816-be9a-4eb9-a693-cfae6a67b049
+		summarizeBy: sum
+		sourceColumn: event_timestamp
+
+		annotation SummarizationSetBy = Automatic
+
+	column event_name
+		dataType: string
+		lineageTag: bd67a071-0966-4c6a-b439-536a94a5719d
+		summarizeBy: none
+		sourceColumn: event_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column user_pseudo_id
+		dataType: string
+		lineageTag: 6139b9b6-1e6d-4316-b05d-aa3c712b85fb
+		summarizeBy: none
+		sourceColumn: user_pseudo_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column ga_session_id
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ffa01a1-134b-452f-a382-cb3e4e3fcc99
+		summarizeBy: sum
+		sourceColumn: ga_session_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column engagement_time_msec
+		dataType: int64
+		formatString: 0
+		lineageTag: 0277e6f5-b920-4f44-be1f-71c4b8b426be
+		summarizeBy: sum
+		sourceColumn: engagement_time_msec
+
+		annotation SummarizationSetBy = Automatic
+
+	column page_location
+		dataType: string
+		lineageTag: 6784a690-500e-4096-a48f-12a32b127df6
+		summarizeBy: none
+		sourceColumn: page_location
+
+		annotation SummarizationSetBy = Automatic
+
+	column event_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b366a9c6-775f-4532-b632-71dd5411e770
+		summarizeBy: none
+		sourceColumn: event_date
+
+		variation Variation
+			isDefault
+			relationship: 72d69729-d39d-4559-bb4d-68ebe40f0a93
+			defaultHierarchy: LocalDateTable_c0dbc8c4-7570-4fc9-a70c-ae1842be6673.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition event_level_sample = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\shrey\Downloads\event_level_sample.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"user_pseudo_id", type text}}),
+				    #"Reordered Columns" = Table.ReorderColumns(#"Changed Type",{"event_date", "event_timestamp", "event_name", "user_pseudo_id", "ga_session_id", "engagement_time_msec", "page_location"}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Reordered Columns",{{"event_date", Int64.Type}, {"event_timestamp", Int64.Type}, {"ga_session_id", Int64.Type}, {"engagement_time_msec", Int64.Type}, {"event_name", type text}, {"user_pseudo_id", type text}, {"page_location", type text}}),
+				    #"Added Custom" = Table.AddColumn(#"Changed Type1", "Custom", each #date(
+				    Number.FromText(Text.Start(Text.From([event_date]), 4)),
+				    Number.FromText(Text.Middle(Text.From([event_date]), 4, 2)),
+				    Number.FromText(Text.End(Text.From([event_date]), 2))
+				)),
+				    #"Renamed Columns" = Table.RenameColumns(#"Added Custom",{{"Custom", "event_date_converted"}}),
+				    #"Changed Type2" = Table.TransformColumnTypes(#"Renamed Columns",{{"event_date_converted", type date}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type2",{"event_date"}),
+				    #"Renamed Columns1" = Table.RenameColumns(#"Removed Columns",{{"event_date_converted", "event_date"}})
+				in
+				    #"Renamed Columns1"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
