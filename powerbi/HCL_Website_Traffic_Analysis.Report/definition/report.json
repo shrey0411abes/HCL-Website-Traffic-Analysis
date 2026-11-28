@@ -9,6 +9,15 @@
         "page": "2.3.1"
       },
       "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "HCL_Analytics_Theme.json",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
     }
   },
   "objects": {
@@ -50,6 +59,17 @@
           "type": "BaseTheme"
         }
       ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "HCL_Analytics_Theme.json",
+          "path": "HCL_Analytics_Theme.json",
+          "type": "CustomTheme"
+        }
+      ]
     }
   ],
   "settings": {
@@ -60,5 +80,5 @@
     "useEnhancedTooltips": true,
     "useDefaultAggregateDisplayName": true
   },
-  "linguisticSchemaSyncVersion": 0
+  "linguisticSchemaSyncVersion": 2
 }

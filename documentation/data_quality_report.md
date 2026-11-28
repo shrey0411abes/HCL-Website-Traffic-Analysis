@@ -55,23 +55,29 @@ The `user_pseudo_id` field must remain Text. Converting it to a numeric data typ
 
 Event dates should be stored and interpreted as Date values in Power BI to support accurate time-based analysis.
 
-### 5.3 Session Reconstruction
+### 5.3 Session Identification & Reconstruction
 
-Reconstructed sessions may differ from original GA4 sessions because the project's sessionisation logic may not reproduce every aspect of GA4's native session processing.
+In GA4, `ga_session_id` alone is not globally unique across users: the 1-day sample contains 2,587 distinct `ga_session_id` values but **2,625** distinct `(user_pseudo_id, ga_session_id)` session pairs. All SQL and Power BI session calculations therefore composite `user_pseudo_id` and `ga_session_id`.
+
+Python 30-minute inactivity-gap reconstruction (`sessionisation.py`) produces **2,592** sessions (-33 vs original GA4 sessions) because the project's sessionisation logic may not reproduce every aspect of GA4's native session boundary processing.
 
 ### 5.4 Aggregation Consistency
 
-Daily distinct user and session counts must not be added together to represent period-wide unique counts. The same user or session may occur on multiple dates.
+Daily distinct user and session counts (`unique_users` = 319,066 daily sum; `unique_sessions` = 360,974 daily sum across 92 days) must not be added together to represent period-wide unique counts. The same user or session may occur on multiple dates.
 
 ### 5.5 Conversion Event Consistency
 
-The event-level sample contains a substantial difference between recorded `add_to_cart` and `begin_checkout` events. This may indicate tracking or instrumentation inconsistencies. It should be investigated rather than interpreted as confirmed checkout failure.
+The event-level sample contains a substantial difference between recorded `add_to_cart` (1 session / 4 events) and `begin_checkout` (95 sessions / 127 events). This indicates a potential tracking or instrumentation inconsistency. It should be investigated rather than interpreted as confirmed checkout failure.
+
+### 5.6 Engagement Time Nulls & SQL Artifact Scope
+
+In `event_level_sample.csv`, 14,963 of 31,272 event rows have null `engagement_time_msec` (16,309 populated rows total 251,699,427 ms, or 4,195.0 minutes), so average engagement time per recorded event (15.43 s) differs from average engagement time per session (95.89 s). Oracle SQL scripts (`01_create_tables.sql`–`06_create_views.sql`) are preserved as project SQL artifacts; their logic has been verified directly against the CSV source data.
 
 ## 6. Analytical Limitations
 
 ### 6.1 Single-Page Session Rate
 
-The observed single-page session rate is 57.10%. It is calculated using the project's reconstructed session logic and is not the official GA4 bounce rate.
+The observed single-page session rate is **57.10%** under the SQL/Power BI GA4-session definition (`1,499` single-page sessions out of `2,625` GA4 sessions; `174` zero-page sessions; `952` multi-page sessions). Under Python's 30-minute reconstructed session logic, the single-page session rate is **57.06%** (`1,479` of `2,592`). Neither metric is the official GA4 bounce rate.
 
 ### 6.2 Funnel Interpretation
 

@@ -1,6 +1,73 @@
 table daily_website_traffic
 	lineageTag: f662919b-32d5-49b7-b115-33206da0602b
 
+	measure 'Total Events' = SUM('daily_website_traffic'[total_events])
+		formatString: #,0
+		displayFolder: Core Traffic KPIs (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000001
+
+	measure 'Total Page Views' = SUM('daily_website_traffic'[page_views])
+		formatString: #,0
+		displayFolder: Core Traffic KPIs (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000002
+
+	measure 'Total Users (Daily Sum)' = SUM('daily_website_traffic'[unique_users])
+		formatString: #,0
+		displayFolder: Core Traffic KPIs (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000003
+
+	measure 'Total Sessions (Daily Sum)' = SUM('daily_website_traffic'[unique_sessions])
+		formatString: #,0
+		displayFolder: Core Traffic KPIs (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000004
+
+	measure 'Average Daily Users' = AVERAGE('daily_website_traffic'[unique_users])
+		formatString: #,0.00
+		displayFolder: Daily Averages (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000005
+
+	measure 'Average Daily Sessions' = AVERAGE('daily_website_traffic'[unique_sessions])
+		formatString: #,0.00
+		displayFolder: Daily Averages (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000006
+
+	measure 'Average Daily Page Views' = AVERAGE('daily_website_traffic'[page_views])
+		formatString: #,0.0
+		displayFolder: Daily Averages (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000007
+
+	measure 'Average Daily Events' = AVERAGE('daily_website_traffic'[total_events])
+		formatString: #,0.0
+		displayFolder: Daily Averages (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000008
+
+	measure 'Events per Session (Daily Ratio)' = DIVIDE([Total Events], [Total Sessions (Daily Sum)], 0)
+		formatString: 0.00
+		displayFolder: Engagement Ratios (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000009
+
+	measure 'Page Views per Session (Daily Ratio)' = DIVIDE([Total Page Views], [Total Sessions (Daily Sum)], 0)
+		formatString: 0.00
+		displayFolder: Engagement Ratios (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000010
+
+	measure 'Days in Selection' = COUNTROWS('daily_website_traffic')
+		formatString: #,0
+		displayFolder: Core Traffic KPIs (92 Days)
+		lineageTag: a1000001-0001-4000-8000-000000000011
+
+	measure 'Dynamic Page Views Title' = "Daily Website Page Views — " & FORMAT(MIN('daily_website_traffic'[traffic_date]), "dd MMM") & " to " & FORMAT(MAX('daily_website_traffic'[traffic_date]), "dd MMM yyyy")
+		displayFolder: UI & Dynamic Context
+		lineageTag: a1000001-0001-4000-8000-000000000012
+
+	measure 'Dynamic Period Subtitle' = "Active Period: " & FORMAT(MIN('daily_website_traffic'[traffic_date]), "dd MMM yyyy") & " – " & FORMAT(MAX('daily_website_traffic'[traffic_date]), "dd MMM yyyy") & " (" & [Days in Selection] & " Days) | Unsmoothed daily trend"
+		displayFolder: UI & Dynamic Context
+		lineageTag: a1000001-0001-4000-8000-000000000013
+
+	measure 'Daily Event Spike Color' = IF([Total Events] >= 75000, "#8B5CF6", "#1F3D2B")
+		displayFolder: UI & Dynamic Context
+		lineageTag: a1000001-0001-4000-8000-000000000014
+
 	column traffic_date
 		dataType: dateTime
 		formatString: Long Date
@@ -57,7 +124,7 @@ table daily_website_traffic
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents("C:\Users\shrey\Downloads\daily_website_traffic.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    Source = Csv.Document(File.Contents("C:\Users\shrey\OneDrive\Documents\HCL-Website-Traffic-Analysis\data\daily_website_traffic.csv"),[Delimiter=",", Columns=5, Encoding=1252, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
 				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"traffic_date", type date}, {"total_events", Int64.Type}, {"unique_users", Int64.Type}, {"page_views", Int64.Type}, {"unique_sessions", Int64.Type}})
 				in

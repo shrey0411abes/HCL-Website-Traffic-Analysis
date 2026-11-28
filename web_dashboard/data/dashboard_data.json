@@ -1,0 +1,3281 @@
+{
+  "metadata": {
+    "project": "HCL Website Traffic Analysis",
+    "disclaimer": "Public Google GA4 sample dataset \u2014 not actual HCL website data.",
+    "daily_period": {
+      "start": "2020-11-01",
+      "end": "2021-01-31",
+      "days": 92
+    },
+    "sample_date": "2020-11-01",
+    "spike_threshold_events": 75000
+  },
+  "daily_traffic": [
+    {
+      "date": "2020-11-01",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 31272,
+      "page_views": 9767,
+      "unique_users": 2365,
+      "unique_sessions": 2625
+    },
+    {
+      "date": "2020-11-02",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 48388,
+      "page_views": 14964,
+      "unique_users": 3262,
+      "unique_sessions": 3731
+    },
+    {
+      "date": "2020-11-03",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 61672,
+      "page_views": 18665,
+      "unique_users": 4648,
+      "unique_sessions": 5356
+    },
+    {
+      "date": "2020-11-04",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 51866,
+      "page_views": 15799,
+      "unique_users": 3734,
+      "unique_sessions": 4344
+    },
+    {
+      "date": "2020-11-05",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 51952,
+      "page_views": 16249,
+      "unique_users": 3272,
+      "unique_sessions": 3846
+    },
+    {
+      "date": "2020-11-06",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 49004,
+      "page_views": 15232,
+      "unique_users": 2813,
+      "unique_sessions": 3332
+    },
+    {
+      "date": "2020-11-07",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 34309,
+      "page_views": 10814,
+      "unique_users": 2004,
+      "unique_sessions": 2283
+    },
+    {
+      "date": "2020-11-08",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 30137,
+      "page_views": 9598,
+      "unique_users": 1919,
+      "unique_sessions": 2170
+    },
+    {
+      "date": "2020-11-09",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 44756,
+      "page_views": 14009,
+      "unique_users": 2805,
+      "unique_sessions": 3282
+    },
+    {
+      "date": "2020-11-10",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 51195,
+      "page_views": 15606,
+      "unique_users": 3260,
+      "unique_sessions": 3835
+    },
+    {
+      "date": "2020-11-11",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 51941,
+      "page_views": 15938,
+      "unique_users": 3296,
+      "unique_sessions": 3820
+    },
+    {
+      "date": "2020-11-12",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 49166,
+      "page_views": 15040,
+      "unique_users": 3179,
+      "unique_sessions": 3702
+    },
+    {
+      "date": "2020-11-13",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 50358,
+      "page_views": 15722,
+      "unique_users": 2860,
+      "unique_sessions": 3347
+    },
+    {
+      "date": "2020-11-14",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 34039,
+      "page_views": 10737,
+      "unique_users": 2076,
+      "unique_sessions": 2369
+    },
+    {
+      "date": "2020-11-15",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 31195,
+      "page_views": 9913,
+      "unique_users": 1957,
+      "unique_sessions": 2214
+    },
+    {
+      "date": "2020-11-16",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 49320,
+      "page_views": 15208,
+      "unique_users": 3085,
+      "unique_sessions": 3541
+    },
+    {
+      "date": "2020-11-17",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 59789,
+      "page_views": 18098,
+      "unique_users": 3449,
+      "unique_sessions": 4079
+    },
+    {
+      "date": "2020-11-18",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 55456,
+      "page_views": 16751,
+      "unique_users": 3505,
+      "unique_sessions": 4133
+    },
+    {
+      "date": "2020-11-19",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 53932,
+      "page_views": 16677,
+      "unique_users": 3566,
+      "unique_sessions": 4197
+    },
+    {
+      "date": "2020-11-20",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 57894,
+      "page_views": 17856,
+      "unique_users": 3477,
+      "unique_sessions": 4141
+    },
+    {
+      "date": "2020-11-21",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 41980,
+      "page_views": 13278,
+      "unique_users": 2755,
+      "unique_sessions": 3198
+    },
+    {
+      "date": "2020-11-22",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 36446,
+      "page_views": 11497,
+      "unique_users": 2359,
+      "unique_sessions": 2689
+    },
+    {
+      "date": "2020-11-23",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 52844,
+      "page_views": 16358,
+      "unique_users": 3421,
+      "unique_sessions": 3968
+    },
+    {
+      "date": "2020-11-24",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 62971,
+      "page_views": 19352,
+      "unique_users": 3821,
+      "unique_sessions": 4441
+    },
+    {
+      "date": "2020-11-25",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 64469,
+      "page_views": 19898,
+      "unique_users": 3988,
+      "unique_sessions": 4619
+    },
+    {
+      "date": "2020-11-26",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 54681,
+      "page_views": 16738,
+      "unique_users": 3626,
+      "unique_sessions": 4190
+    },
+    {
+      "date": "2020-11-27",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 54254,
+      "page_views": 16510,
+      "unique_users": 3512,
+      "unique_sessions": 3985
+    },
+    {
+      "date": "2020-11-28",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 44643,
+      "page_views": 13590,
+      "unique_users": 3010,
+      "unique_sessions": 3396
+    },
+    {
+      "date": "2020-11-29",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 42169,
+      "page_views": 12999,
+      "unique_users": 2887,
+      "unique_sessions": 3262
+    },
+    {
+      "date": "2020-11-30",
+      "monthKey": "2020-11",
+      "monthLabel": "November 2020",
+      "total_events": 70614,
+      "page_views": 21041,
+      "unique_users": 3971,
+      "unique_sessions": 4593
+    },
+    {
+      "date": "2020-12-01",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 71804,
+      "page_views": 21511,
+      "unique_users": 4308,
+      "unique_sessions": 5000
+    },
+    {
+      "date": "2020-12-02",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 66832,
+      "page_views": 19866,
+      "unique_users": 4101,
+      "unique_sessions": 4814
+    },
+    {
+      "date": "2020-12-03",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 71689,
+      "page_views": 21359,
+      "unique_users": 4464,
+      "unique_sessions": 5200
+    },
+    {
+      "date": "2020-12-04",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 69393,
+      "page_views": 20703,
+      "unique_users": 4131,
+      "unique_sessions": 4725
+    },
+    {
+      "date": "2020-12-05",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 49528,
+      "page_views": 14975,
+      "unique_users": 3082,
+      "unique_sessions": 3510
+    },
+    {
+      "date": "2020-12-06",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 42828,
+      "page_views": 13065,
+      "unique_users": 2948,
+      "unique_sessions": 3339
+    },
+    {
+      "date": "2020-12-07",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 71632,
+      "page_views": 21324,
+      "unique_users": 4709,
+      "unique_sessions": 5461
+    },
+    {
+      "date": "2020-12-08",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 92199,
+      "page_views": 27130,
+      "unique_users": 6689,
+      "unique_sessions": 7588
+    },
+    {
+      "date": "2020-12-09",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 82315,
+      "page_views": 24193,
+      "unique_users": 5531,
+      "unique_sessions": 6290
+    },
+    {
+      "date": "2020-12-10",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 80855,
+      "page_views": 24060,
+      "unique_users": 5241,
+      "unique_sessions": 6011
+    },
+    {
+      "date": "2020-12-11",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 75780,
+      "page_views": 22212,
+      "unique_users": 4948,
+      "unique_sessions": 5617
+    },
+    {
+      "date": "2020-12-12",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 56146,
+      "page_views": 16923,
+      "unique_users": 3750,
+      "unique_sessions": 4143
+    },
+    {
+      "date": "2020-12-13",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 46886,
+      "page_views": 14322,
+      "unique_users": 3402,
+      "unique_sessions": 3710
+    },
+    {
+      "date": "2020-12-14",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 66082,
+      "page_views": 19470,
+      "unique_users": 4552,
+      "unique_sessions": 5106
+    },
+    {
+      "date": "2020-12-15",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 72774,
+      "page_views": 20822,
+      "unique_users": 4992,
+      "unique_sessions": 5759
+    },
+    {
+      "date": "2020-12-16",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 67497,
+      "page_views": 19236,
+      "unique_users": 4820,
+      "unique_sessions": 5542
+    },
+    {
+      "date": "2020-12-17",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 63887,
+      "page_views": 18136,
+      "unique_users": 4711,
+      "unique_sessions": 5356
+    },
+    {
+      "date": "2020-12-18",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 56742,
+      "page_views": 16028,
+      "unique_users": 4261,
+      "unique_sessions": 4843
+    },
+    {
+      "date": "2020-12-19",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 37342,
+      "page_views": 10728,
+      "unique_users": 3236,
+      "unique_sessions": 3595
+    },
+    {
+      "date": "2020-12-20",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 30071,
+      "page_views": 8552,
+      "unique_users": 2966,
+      "unique_sessions": 3296
+    },
+    {
+      "date": "2020-12-21",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 42623,
+      "page_views": 12294,
+      "unique_users": 3627,
+      "unique_sessions": 4017
+    },
+    {
+      "date": "2020-12-22",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 44519,
+      "page_views": 12775,
+      "unique_users": 3405,
+      "unique_sessions": 3848
+    },
+    {
+      "date": "2020-12-23",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 40040,
+      "page_views": 11356,
+      "unique_users": 3123,
+      "unique_sessions": 3448
+    },
+    {
+      "date": "2020-12-24",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 26139,
+      "page_views": 7357,
+      "unique_users": 2601,
+      "unique_sessions": 2804
+    },
+    {
+      "date": "2020-12-25",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 21355,
+      "page_views": 5956,
+      "unique_users": 2491,
+      "unique_sessions": 2648
+    },
+    {
+      "date": "2020-12-26",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 22121,
+      "page_views": 6291,
+      "unique_users": 2472,
+      "unique_sessions": 2677
+    },
+    {
+      "date": "2020-12-27",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 22496,
+      "page_views": 6226,
+      "unique_users": 2493,
+      "unique_sessions": 2680
+    },
+    {
+      "date": "2020-12-28",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 32576,
+      "page_views": 9831,
+      "unique_users": 3042,
+      "unique_sessions": 3358
+    },
+    {
+      "date": "2020-12-29",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 33975,
+      "page_views": 11770,
+      "unique_users": 3124,
+      "unique_sessions": 3439
+    },
+    {
+      "date": "2020-12-30",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 30062,
+      "page_views": 10514,
+      "unique_users": 2955,
+      "unique_sessions": 3215
+    },
+    {
+      "date": "2020-12-31",
+      "monthKey": "2020-12",
+      "monthLabel": "December 2020",
+      "total_events": 24537,
+      "page_views": 8535,
+      "unique_users": 2444,
+      "unique_sessions": 2629
+    },
+    {
+      "date": "2021-01-01",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 22096,
+      "page_views": 7906,
+      "unique_users": 2160,
+      "unique_sessions": 2311
+    },
+    {
+      "date": "2021-01-02",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 23599,
+      "page_views": 8450,
+      "unique_users": 2581,
+      "unique_sessions": 2734
+    },
+    {
+      "date": "2021-01-03",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 24743,
+      "page_views": 8812,
+      "unique_users": 2579,
+      "unique_sessions": 2791
+    },
+    {
+      "date": "2021-01-04",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 31395,
+      "page_views": 11010,
+      "unique_users": 3079,
+      "unique_sessions": 3373
+    },
+    {
+      "date": "2021-01-05",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 42827,
+      "page_views": 14850,
+      "unique_users": 4101,
+      "unique_sessions": 4495
+    },
+    {
+      "date": "2021-01-06",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 56076,
+      "page_views": 19233,
+      "unique_users": 5486,
+      "unique_sessions": 6002
+    },
+    {
+      "date": "2021-01-07",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 44473,
+      "page_views": 15375,
+      "unique_users": 4171,
+      "unique_sessions": 4668
+    },
+    {
+      "date": "2021-01-08",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 41201,
+      "page_views": 14381,
+      "unique_users": 3803,
+      "unique_sessions": 4266
+    },
+    {
+      "date": "2021-01-09",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 31630,
+      "page_views": 11035,
+      "unique_users": 2958,
+      "unique_sessions": 3268
+    },
+    {
+      "date": "2021-01-10",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 27429,
+      "page_views": 9674,
+      "unique_users": 2772,
+      "unique_sessions": 3005
+    },
+    {
+      "date": "2021-01-11",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 38144,
+      "page_views": 13159,
+      "unique_users": 3606,
+      "unique_sessions": 3958
+    },
+    {
+      "date": "2021-01-12",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 48498,
+      "page_views": 16693,
+      "unique_users": 4195,
+      "unique_sessions": 4730
+    },
+    {
+      "date": "2021-01-13",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 45541,
+      "page_views": 15653,
+      "unique_users": 4131,
+      "unique_sessions": 4577
+    },
+    {
+      "date": "2021-01-14",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 45685,
+      "page_views": 15534,
+      "unique_users": 3909,
+      "unique_sessions": 4374
+    },
+    {
+      "date": "2021-01-15",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 40405,
+      "page_views": 13841,
+      "unique_users": 3550,
+      "unique_sessions": 3941
+    },
+    {
+      "date": "2021-01-16",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 30261,
+      "page_views": 10556,
+      "unique_users": 2892,
+      "unique_sessions": 3183
+    },
+    {
+      "date": "2021-01-17",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 27064,
+      "page_views": 9563,
+      "unique_users": 2716,
+      "unique_sessions": 2991
+    },
+    {
+      "date": "2021-01-18",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 32358,
+      "page_views": 11332,
+      "unique_users": 3226,
+      "unique_sessions": 3616
+    },
+    {
+      "date": "2021-01-19",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 50474,
+      "page_views": 17099,
+      "unique_users": 3713,
+      "unique_sessions": 4190
+    },
+    {
+      "date": "2021-01-20",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 64109,
+      "page_views": 21007,
+      "unique_users": 4222,
+      "unique_sessions": 4818
+    },
+    {
+      "date": "2021-01-21",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 52686,
+      "page_views": 17677,
+      "unique_users": 4198,
+      "unique_sessions": 4697
+    },
+    {
+      "date": "2021-01-22",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 49922,
+      "page_views": 16803,
+      "unique_users": 3605,
+      "unique_sessions": 4101
+    },
+    {
+      "date": "2021-01-23",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 34322,
+      "page_views": 11960,
+      "unique_users": 2824,
+      "unique_sessions": 3144
+    },
+    {
+      "date": "2021-01-24",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 31702,
+      "page_views": 11038,
+      "unique_users": 2701,
+      "unique_sessions": 2977
+    },
+    {
+      "date": "2021-01-25",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 41718,
+      "page_views": 14582,
+      "unique_users": 3507,
+      "unique_sessions": 3919
+    },
+    {
+      "date": "2021-01-26",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 42232,
+      "page_views": 14861,
+      "unique_users": 3586,
+      "unique_sessions": 4099
+    },
+    {
+      "date": "2021-01-27",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 48665,
+      "page_views": 16989,
+      "unique_users": 4017,
+      "unique_sessions": 4606
+    },
+    {
+      "date": "2021-01-28",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 43131,
+      "page_views": 15149,
+      "unique_users": 3735,
+      "unique_sessions": 4228
+    },
+    {
+      "date": "2021-01-29",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 40877,
+      "page_views": 14235,
+      "unique_users": 3386,
+      "unique_sessions": 3799
+    },
+    {
+      "date": "2021-01-30",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 30395,
+      "page_views": 11049,
+      "unique_users": 2610,
+      "unique_sessions": 2908
+    },
+    {
+      "date": "2021-01-31",
+      "monthKey": "2021-01",
+      "monthLabel": "January 2021",
+      "total_events": 26489,
+      "page_views": 9498,
+      "unique_users": 2546,
+      "unique_sessions": 2849
+    }
+  ],
+  "event_sample": {
+    "overall": {
+      "events": 31272,
+      "distinct_users": 2365,
+      "ga4_sessions": 2625,
+      "page_views": 9767,
+      "single_page_sessions": 1499,
+      "multi_page_sessions": 952,
+      "zero_page_sessions": 174,
+      "single_page_session_rate": 57.1,
+      "engagement_minutes": 4194.99,
+      "recorded_engagement_events": 16309,
+      "avg_engagement_sec_recorded": 15.43,
+      "avg_engagement_sec_per_session": 95.89,
+      "sample_date": "2020-11-01",
+      "reconstructed_sessions": 2592,
+      "reconstructed_single_page_sessions": 1479,
+      "reconstructed_single_page_rate": 57.06,
+      "distinct_page_locations": 358
+    },
+    "event_types": [
+      {
+        "events": 9767,
+        "distinct_users": 2302,
+        "ga4_sessions": 2451,
+        "page_views": 9767,
+        "single_page_sessions": 1499,
+        "multi_page_sessions": 952,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 61.16,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 0,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.0,
+        "event_name": "page_view"
+      },
+      {
+        "events": 8667,
+        "distinct_users": 1844,
+        "ga4_sessions": 1968,
+        "page_views": 0,
+        "single_page_sessions": 892,
+        "multi_page_sessions": 907,
+        "zero_page_sessions": 169,
+        "single_page_session_rate": 45.33,
+        "engagement_minutes": 3081.91,
+        "recorded_engagement_events": 8460,
+        "avg_engagement_sec_recorded": 21.86,
+        "avg_engagement_sec_per_session": 93.96,
+        "event_name": "user_engagement"
+      },
+      {
+        "events": 3380,
+        "distinct_users": 516,
+        "ga4_sessions": 537,
+        "page_views": 0,
+        "single_page_sessions": 101,
+        "multi_page_sessions": 433,
+        "zero_page_sessions": 3,
+        "single_page_session_rate": 18.81,
+        "engagement_minutes": 454.23,
+        "recorded_engagement_events": 3288,
+        "avg_engagement_sec_recorded": 8.29,
+        "avg_engagement_sec_per_session": 50.75,
+        "event_name": "view_item"
+      },
+      {
+        "events": 3040,
+        "distinct_users": 1168,
+        "ga4_sessions": 1232,
+        "page_views": 0,
+        "single_page_sessions": 498,
+        "multi_page_sessions": 728,
+        "zero_page_sessions": 6,
+        "single_page_session_rate": 40.42,
+        "engagement_minutes": 633.43,
+        "recorded_engagement_events": 2894,
+        "avg_engagement_sec_recorded": 13.13,
+        "avg_engagement_sec_per_session": 30.85,
+        "event_name": "scroll"
+      },
+      {
+        "events": 2594,
+        "distinct_users": 2339,
+        "ga4_sessions": 2594,
+        "page_views": 0,
+        "single_page_sessions": 1487,
+        "multi_page_sessions": 938,
+        "zero_page_sessions": 169,
+        "single_page_session_rate": 57.32,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 0,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.0,
+        "event_name": "session_start"
+      },
+      {
+        "events": 1946,
+        "distinct_users": 1946,
+        "ga4_sessions": 1946,
+        "page_views": 0,
+        "single_page_sessions": 1222,
+        "multi_page_sessions": 724,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 62.8,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 0,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.0,
+        "event_name": "first_visit"
+      },
+      {
+        "events": 1263,
+        "distinct_users": 779,
+        "ga4_sessions": 829,
+        "page_views": 0,
+        "single_page_sessions": 195,
+        "multi_page_sessions": 632,
+        "zero_page_sessions": 2,
+        "single_page_session_rate": 23.52,
+        "engagement_minutes": 4.35,
+        "recorded_engagement_events": 1095,
+        "avg_engagement_sec_recorded": 0.24,
+        "avg_engagement_sec_per_session": 0.31,
+        "event_name": "view_promotion"
+      },
+      {
+        "events": 194,
+        "distinct_users": 105,
+        "ga4_sessions": 109,
+        "page_views": 0,
+        "single_page_sessions": 4,
+        "multi_page_sessions": 105,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 3.67,
+        "engagement_minutes": 0.57,
+        "recorded_engagement_events": 185,
+        "avg_engagement_sec_recorded": 0.18,
+        "avg_engagement_sec_per_session": 0.31,
+        "event_name": "view_search_results"
+      },
+      {
+        "events": 127,
+        "distinct_users": 91,
+        "ga4_sessions": 95,
+        "page_views": 0,
+        "single_page_sessions": 0,
+        "multi_page_sessions": 95,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 0.0,
+        "engagement_minutes": 0.02,
+        "recorded_engagement_events": 123,
+        "avg_engagement_sec_recorded": 0.01,
+        "avg_engagement_sec_per_session": 0.02,
+        "event_name": "add_shipping_info"
+      },
+      {
+        "events": 127,
+        "distinct_users": 91,
+        "ga4_sessions": 95,
+        "page_views": 0,
+        "single_page_sessions": 0,
+        "multi_page_sessions": 95,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 0.0,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 120,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.0,
+        "event_name": "begin_checkout"
+      },
+      {
+        "events": 73,
+        "distinct_users": 26,
+        "ga4_sessions": 29,
+        "page_views": 0,
+        "single_page_sessions": 0,
+        "multi_page_sessions": 29,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 0.0,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 67,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.01,
+        "event_name": "add_payment_info"
+      },
+      {
+        "events": 57,
+        "distinct_users": 51,
+        "ga4_sessions": 51,
+        "page_views": 0,
+        "single_page_sessions": 1,
+        "multi_page_sessions": 50,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 1.96,
+        "engagement_minutes": 18.87,
+        "recorded_engagement_events": 56,
+        "avg_engagement_sec_recorded": 20.22,
+        "avg_engagement_sec_per_session": 22.21,
+        "event_name": "select_promotion"
+      },
+      {
+        "events": 14,
+        "distinct_users": 13,
+        "ga4_sessions": 13,
+        "page_views": 0,
+        "single_page_sessions": 0,
+        "multi_page_sessions": 13,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 0.0,
+        "engagement_minutes": 0.05,
+        "recorded_engagement_events": 11,
+        "avg_engagement_sec_recorded": 0.27,
+        "avg_engagement_sec_per_session": 0.23,
+        "event_name": "purchase"
+      },
+      {
+        "events": 11,
+        "distinct_users": 9,
+        "ga4_sessions": 9,
+        "page_views": 0,
+        "single_page_sessions": 1,
+        "multi_page_sessions": 7,
+        "zero_page_sessions": 1,
+        "single_page_session_rate": 11.11,
+        "engagement_minutes": 1.55,
+        "recorded_engagement_events": 10,
+        "avg_engagement_sec_recorded": 9.31,
+        "avg_engagement_sec_per_session": 10.34,
+        "event_name": "click"
+      },
+      {
+        "events": 8,
+        "distinct_users": 4,
+        "ga4_sessions": 4,
+        "page_views": 0,
+        "single_page_sessions": 2,
+        "multi_page_sessions": 1,
+        "zero_page_sessions": 1,
+        "single_page_session_rate": 50.0,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 0,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.0,
+        "event_name": "view_item_list"
+      },
+      {
+        "events": 4,
+        "distinct_users": 1,
+        "ga4_sessions": 1,
+        "page_views": 0,
+        "single_page_sessions": 0,
+        "multi_page_sessions": 1,
+        "zero_page_sessions": 0,
+        "single_page_session_rate": 0.0,
+        "engagement_minutes": 0.0,
+        "recorded_engagement_events": 0,
+        "avg_engagement_sec_recorded": 0.0,
+        "avg_engagement_sec_per_session": 0.0,
+        "event_name": "add_to_cart"
+      }
+    ],
+    "top_pages_page_view": [
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/",
+        "page_views": 1143,
+        "total_events": 4589,
+        "distinct_users": 754,
+        "ga4_sessions": 802,
+        "all_distinct_users": 777,
+        "all_ga4_sessions": 865
+      },
+      {
+        "page_location": "https://www.googlemerchandisestore.com/",
+        "page_views": 678,
+        "total_events": 2848,
+        "distinct_users": 550,
+        "ga4_sessions": 568,
+        "all_distinct_users": 556,
+        "all_ga4_sessions": 579
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/basket.html",
+        "page_views": 473,
+        "total_events": 1129,
+        "distinct_users": 208,
+        "ga4_sessions": 219,
+        "all_distinct_users": 210,
+        "all_ga4_sessions": 226
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/signin.html",
+        "page_views": 382,
+        "total_events": 884,
+        "distinct_users": 209,
+        "ga4_sessions": 220,
+        "all_distinct_users": 212,
+        "all_ga4_sessions": 223
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/store.html",
+        "page_views": 340,
+        "total_events": 1025,
+        "distinct_users": 190,
+        "ga4_sessions": 193,
+        "all_distinct_users": 193,
+        "all_ga4_sessions": 198
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware",
+        "page_views": 294,
+        "total_events": 938,
+        "distinct_users": 259,
+        "ga4_sessions": 266,
+        "all_distinct_users": 264,
+        "all_ga4_sessions": 277
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+        "page_views": 264,
+        "total_events": 885,
+        "distinct_users": 174,
+        "ga4_sessions": 178,
+        "all_distinct_users": 175,
+        "all_ga4_sessions": 185
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/Google Redesign/Lifestyle/Drinkware",
+        "page_views": 261,
+        "total_events": 1015,
+        "distinct_users": 260,
+        "ga4_sessions": 260,
+        "all_distinct_users": 263,
+        "all_ga4_sessions": 272
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens",
+        "page_views": 257,
+        "total_events": 863,
+        "distinct_users": 170,
+        "ga4_sessions": 174,
+        "all_distinct_users": 174,
+        "all_ga4_sessions": 183
+      },
+      {
+        "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Hats",
+        "page_views": 231,
+        "total_events": 677,
+        "distinct_users": 132,
+        "ga4_sessions": 136,
+        "all_distinct_users": 134,
+        "all_ga4_sessions": 142
+      }
+    ],
+    "per_event_slices": {
+      "add_payment_info": {
+        "summary": {
+          "events": 73,
+          "distinct_users": 26,
+          "ga4_sessions": 29,
+          "page_views": 0,
+          "single_page_sessions": 0,
+          "multi_page_sessions": 29,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 0.0,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 67,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.01,
+          "event_name": "add_payment_info"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/payment.html",
+            "events": 73,
+            "page_views": 0,
+            "distinct_users": 26,
+            "ga4_sessions": 29
+          }
+        ]
+      },
+      "add_shipping_info": {
+        "summary": {
+          "events": 127,
+          "distinct_users": 91,
+          "ga4_sessions": 95,
+          "page_views": 0,
+          "single_page_sessions": 0,
+          "multi_page_sessions": 95,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 0.0,
+          "engagement_minutes": 0.02,
+          "recorded_engagement_events": 123,
+          "avg_engagement_sec_recorded": 0.01,
+          "avg_engagement_sec_per_session": 0.02,
+          "event_name": "add_shipping_info"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/yourinfo.html",
+            "events": 125,
+            "page_views": 0,
+            "distinct_users": 90,
+            "ga4_sessions": 94
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/google+redesign/apparel/mens/yourinfo.html",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/yourinfo.html/home",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          }
+        ]
+      },
+      "add_to_cart": {
+        "summary": {
+          "events": 4,
+          "distinct_users": 1,
+          "ga4_sessions": 1,
+          "page_views": 0,
+          "single_page_sessions": 0,
+          "multi_page_sessions": 1,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 0.0,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 0,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.0,
+          "event_name": "add_to_cart"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 4,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          }
+        ]
+      },
+      "begin_checkout": {
+        "summary": {
+          "events": 127,
+          "distinct_users": 91,
+          "ga4_sessions": 95,
+          "page_views": 0,
+          "single_page_sessions": 0,
+          "multi_page_sessions": 95,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 0.0,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 120,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.0,
+          "event_name": "begin_checkout"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/yourinfo.html",
+            "events": 125,
+            "page_views": 0,
+            "distinct_users": 90,
+            "ga4_sessions": 94
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/google+redesign/apparel/mens/yourinfo.html",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/yourinfo.html/home",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          }
+        ]
+      },
+      "click": {
+        "summary": {
+          "events": 11,
+          "distinct_users": 9,
+          "ga4_sessions": 9,
+          "page_views": 0,
+          "single_page_sessions": 1,
+          "multi_page_sessions": 7,
+          "zero_page_sessions": 1,
+          "single_page_session_rate": 11.11,
+          "engagement_minutes": 1.55,
+          "recorded_engagement_events": 10,
+          "avg_engagement_sec_recorded": 9.31,
+          "avg_engagement_sec_per_session": 10.34,
+          "event_name": "click"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/myaccount.html",
+            "events": 7,
+            "page_views": 0,
+            "distinct_users": 5,
+            "ga4_sessions": 5
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store-policies/frequently-asked-questions/",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store-policies/return-policy/",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          },
+          {
+            "page_location": "https://www.googlemerchandisestore.com/",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          }
+        ]
+      },
+      "first_visit": {
+        "summary": {
+          "events": 1946,
+          "distinct_users": 1946,
+          "ga4_sessions": 1946,
+          "page_views": 0,
+          "single_page_sessions": 1222,
+          "multi_page_sessions": 724,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 62.8,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 0,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.0,
+          "event_name": "first_visit"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://www.googlemerchandisestore.com/",
+            "events": 444,
+            "page_views": 0,
+            "distinct_users": 444,
+            "ga4_sessions": 444
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 429,
+            "page_views": 0,
+            "distinct_users": 429,
+            "ga4_sessions": 429
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google Redesign/Lifestyle/Drinkware",
+            "events": 260,
+            "page_views": 0,
+            "distinct_users": 260,
+            "ga4_sessions": 260
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware",
+            "events": 155,
+            "page_views": 0,
+            "distinct_users": 155,
+            "ga4_sessions": 155
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Shop+by+Brand/YouTube",
+            "events": 131,
+            "page_views": 0,
+            "distinct_users": 131,
+            "ga4_sessions": 131
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Bags",
+            "events": 63,
+            "page_views": 0,
+            "distinct_users": 63,
+            "ga4_sessions": 63
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens/Mens+T+Shirts",
+            "events": 58,
+            "page_views": 0,
+            "distinct_users": 58,
+            "ga4_sessions": 58
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 38,
+            "page_views": 0,
+            "distinct_users": 38,
+            "ga4_sessions": 38
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Stationery/Stickers",
+            "events": 29,
+            "page_views": 0,
+            "distinct_users": 29,
+            "ga4_sessions": 29
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/bags/backpacks/",
+            "events": 28,
+            "page_views": 0,
+            "distinct_users": 28,
+            "ga4_sessions": 28
+          }
+        ]
+      },
+      "page_view": {
+        "summary": {
+          "events": 9767,
+          "distinct_users": 2302,
+          "ga4_sessions": 2451,
+          "page_views": 9767,
+          "single_page_sessions": 1499,
+          "multi_page_sessions": 952,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 61.16,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 0,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.0,
+          "event_name": "page_view"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 1143,
+            "page_views": 1143,
+            "distinct_users": 754,
+            "ga4_sessions": 802
+          },
+          {
+            "page_location": "https://www.googlemerchandisestore.com/",
+            "events": 678,
+            "page_views": 678,
+            "distinct_users": 550,
+            "ga4_sessions": 568
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/basket.html",
+            "events": 473,
+            "page_views": 473,
+            "distinct_users": 208,
+            "ga4_sessions": 219
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/signin.html",
+            "events": 382,
+            "page_views": 382,
+            "distinct_users": 209,
+            "ga4_sessions": 220
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store.html",
+            "events": 340,
+            "page_views": 340,
+            "distinct_users": 190,
+            "ga4_sessions": 193
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware",
+            "events": 294,
+            "page_views": 294,
+            "distinct_users": 259,
+            "ga4_sessions": 266
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 264,
+            "page_views": 264,
+            "distinct_users": 174,
+            "ga4_sessions": 178
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google Redesign/Lifestyle/Drinkware",
+            "events": 261,
+            "page_views": 261,
+            "distinct_users": 260,
+            "ga4_sessions": 260
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens",
+            "events": 257,
+            "page_views": 257,
+            "distinct_users": 170,
+            "ga4_sessions": 174
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Hats",
+            "events": 231,
+            "page_views": 231,
+            "distinct_users": 132,
+            "ga4_sessions": 136
+          }
+        ]
+      },
+      "purchase": {
+        "summary": {
+          "events": 14,
+          "distinct_users": 13,
+          "ga4_sessions": 13,
+          "page_views": 0,
+          "single_page_sessions": 0,
+          "multi_page_sessions": 13,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 0.0,
+          "engagement_minutes": 0.05,
+          "recorded_engagement_events": 11,
+          "avg_engagement_sec_recorded": 0.27,
+          "avg_engagement_sec_per_session": 0.23,
+          "event_name": "purchase"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/ordercompleted.html",
+            "events": 14,
+            "page_views": 0,
+            "distinct_users": 13,
+            "ga4_sessions": 13
+          }
+        ]
+      },
+      "scroll": {
+        "summary": {
+          "events": 3040,
+          "distinct_users": 1168,
+          "ga4_sessions": 1232,
+          "page_views": 0,
+          "single_page_sessions": 498,
+          "multi_page_sessions": 728,
+          "zero_page_sessions": 6,
+          "single_page_session_rate": 40.42,
+          "engagement_minutes": 633.43,
+          "recorded_engagement_events": 2894,
+          "avg_engagement_sec_recorded": 13.13,
+          "avg_engagement_sec_per_session": 30.85,
+          "event_name": "scroll"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://www.googlemerchandisestore.com/",
+            "events": 596,
+            "page_views": 0,
+            "distinct_users": 497,
+            "ga4_sessions": 514
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 257,
+            "page_views": 0,
+            "distinct_users": 236,
+            "ga4_sessions": 243
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/basket.html",
+            "events": 181,
+            "page_views": 0,
+            "distinct_users": 105,
+            "ga4_sessions": 113
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store.html",
+            "events": 119,
+            "page_views": 0,
+            "distinct_users": 81,
+            "ga4_sessions": 81
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens",
+            "events": 116,
+            "page_views": 0,
+            "distinct_users": 91,
+            "ga4_sessions": 94
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/signin.html",
+            "events": 110,
+            "page_views": 0,
+            "distinct_users": 81,
+            "ga4_sessions": 86
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 105,
+            "page_views": 0,
+            "distinct_users": 68,
+            "ga4_sessions": 69
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/asearch.html",
+            "events": 97,
+            "page_views": 0,
+            "distinct_users": 63,
+            "ga4_sessions": 64
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Shop+by+Brand/YouTube",
+            "events": 94,
+            "page_views": 0,
+            "distinct_users": 84,
+            "ga4_sessions": 84
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Clearance",
+            "events": 81,
+            "page_views": 0,
+            "distinct_users": 60,
+            "ga4_sessions": 62
+          }
+        ]
+      },
+      "select_promotion": {
+        "summary": {
+          "events": 57,
+          "distinct_users": 51,
+          "ga4_sessions": 51,
+          "page_views": 0,
+          "single_page_sessions": 1,
+          "multi_page_sessions": 50,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 1.96,
+          "engagement_minutes": 18.87,
+          "recorded_engagement_events": 56,
+          "avg_engagement_sec_recorded": 20.22,
+          "avg_engagement_sec_per_session": 22.21,
+          "event_name": "select_promotion"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 44,
+            "page_views": 0,
+            "distinct_users": 41,
+            "ga4_sessions": 41
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store.html",
+            "events": 13,
+            "page_views": 0,
+            "distinct_users": 13,
+            "ga4_sessions": 13
+          }
+        ]
+      },
+      "session_start": {
+        "summary": {
+          "events": 2594,
+          "distinct_users": 2339,
+          "ga4_sessions": 2594,
+          "page_views": 0,
+          "single_page_sessions": 1487,
+          "multi_page_sessions": 938,
+          "zero_page_sessions": 169,
+          "single_page_session_rate": 57.32,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 0,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.0,
+          "event_name": "session_start"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 612,
+            "page_views": 0,
+            "distinct_users": 552,
+            "ga4_sessions": 612
+          },
+          {
+            "page_location": "https://www.googlemerchandisestore.com/",
+            "events": 548,
+            "page_views": 0,
+            "distinct_users": 528,
+            "ga4_sessions": 548
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google Redesign/Lifestyle/Drinkware",
+            "events": 272,
+            "page_views": 0,
+            "distinct_users": 263,
+            "ga4_sessions": 272
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware",
+            "events": 188,
+            "page_views": 0,
+            "distinct_users": 178,
+            "ga4_sessions": 188
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Shop+by+Brand/YouTube",
+            "events": 144,
+            "page_views": 0,
+            "distinct_users": 138,
+            "ga4_sessions": 144
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Bags",
+            "events": 81,
+            "page_views": 0,
+            "distinct_users": 77,
+            "ga4_sessions": 81
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 64,
+            "page_views": 0,
+            "distinct_users": 59,
+            "ga4_sessions": 64
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens/Mens+T+Shirts",
+            "events": 64,
+            "page_views": 0,
+            "distinct_users": 62,
+            "ga4_sessions": 64
+          },
+          {
+            "page_location": "https://googlemerchandisestore.com/",
+            "events": 36,
+            "page_views": 0,
+            "distinct_users": 35,
+            "ga4_sessions": 36
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens",
+            "events": 34,
+            "page_views": 0,
+            "distinct_users": 33,
+            "ga4_sessions": 34
+          }
+        ]
+      },
+      "user_engagement": {
+        "summary": {
+          "events": 8667,
+          "distinct_users": 1844,
+          "ga4_sessions": 1968,
+          "page_views": 0,
+          "single_page_sessions": 892,
+          "multi_page_sessions": 907,
+          "zero_page_sessions": 169,
+          "single_page_session_rate": 45.33,
+          "engagement_minutes": 3081.91,
+          "recorded_engagement_events": 8460,
+          "avg_engagement_sec_recorded": 21.86,
+          "avg_engagement_sec_per_session": 93.96,
+          "event_name": "user_engagement"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 972,
+            "page_views": 0,
+            "distinct_users": 667,
+            "ga4_sessions": 691
+          },
+          {
+            "page_location": "https://www.googlemerchandisestore.com/",
+            "events": 581,
+            "page_views": 0,
+            "distinct_users": 488,
+            "ga4_sessions": 502
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/basket.html",
+            "events": 445,
+            "page_views": 0,
+            "distinct_users": 194,
+            "ga4_sessions": 204
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/signin.html",
+            "events": 357,
+            "page_views": 0,
+            "distinct_users": 203,
+            "ga4_sessions": 209
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store.html",
+            "events": 297,
+            "page_views": 0,
+            "distinct_users": 161,
+            "ga4_sessions": 164
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens",
+            "events": 237,
+            "page_views": 0,
+            "distinct_users": 158,
+            "ga4_sessions": 161
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Hats",
+            "events": 225,
+            "page_views": 0,
+            "distinct_users": 128,
+            "ga4_sessions": 131
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 223,
+            "page_views": 0,
+            "distinct_users": 144,
+            "ga4_sessions": 145
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google Redesign/Lifestyle/Drinkware",
+            "events": 222,
+            "page_views": 0,
+            "distinct_users": 220,
+            "ga4_sessions": 220
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Clearance",
+            "events": 198,
+            "page_views": 0,
+            "distinct_users": 136,
+            "ga4_sessions": 139
+          }
+        ]
+      },
+      "view_item": {
+        "summary": {
+          "events": 3380,
+          "distinct_users": 516,
+          "ga4_sessions": 537,
+          "page_views": 0,
+          "single_page_sessions": 101,
+          "multi_page_sessions": 433,
+          "zero_page_sessions": 3,
+          "single_page_session_rate": 18.81,
+          "engagement_minutes": 454.23,
+          "recorded_engagement_events": 3288,
+          "avg_engagement_sec_recorded": 8.29,
+          "avg_engagement_sec_per_session": 50.75,
+          "event_name": "view_item"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens",
+            "events": 198,
+            "page_views": 0,
+            "distinct_users": 76,
+            "ga4_sessions": 77
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 182,
+            "page_views": 0,
+            "distinct_users": 51,
+            "ga4_sessions": 51
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Clearance",
+            "events": 180,
+            "page_views": 0,
+            "distinct_users": 52,
+            "ga4_sessions": 54
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Hats",
+            "events": 173,
+            "page_views": 0,
+            "distinct_users": 94,
+            "ga4_sessions": 95
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store.html",
+            "events": 86,
+            "page_views": 0,
+            "distinct_users": 30,
+            "ga4_sessions": 31
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/asearch.html",
+            "events": 81,
+            "page_views": 0,
+            "distinct_users": 45,
+            "ga4_sessions": 46
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Bags",
+            "events": 78,
+            "page_views": 0,
+            "distinct_users": 38,
+            "ga4_sessions": 39
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/YouTube+Twill+Cap+Sandwich+Black",
+            "events": 73,
+            "page_views": 0,
+            "distinct_users": 51,
+            "ga4_sessions": 51
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Shop+by+Brand/YouTube",
+            "events": 73,
+            "page_views": 0,
+            "distinct_users": 34,
+            "ga4_sessions": 34
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Google+Cotopaxi+Shell",
+            "events": 56,
+            "page_views": 0,
+            "distinct_users": 53,
+            "ga4_sessions": 53
+          }
+        ]
+      },
+      "view_item_list": {
+        "summary": {
+          "events": 8,
+          "distinct_users": 4,
+          "ga4_sessions": 4,
+          "page_views": 0,
+          "single_page_sessions": 2,
+          "multi_page_sessions": 1,
+          "zero_page_sessions": 1,
+          "single_page_session_rate": 50.0,
+          "engagement_minutes": 0.0,
+          "recorded_engagement_events": 0,
+          "avg_engagement_sec_recorded": 0.0,
+          "avg_engagement_sec_per_session": 0.0,
+          "event_name": "view_item_list"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel",
+            "events": 5,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Bags",
+            "events": 2,
+            "page_views": 0,
+            "distinct_users": 2,
+            "ga4_sessions": 2
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware",
+            "events": 1,
+            "page_views": 0,
+            "distinct_users": 1,
+            "ga4_sessions": 1
+          }
+        ]
+      },
+      "view_promotion": {
+        "summary": {
+          "events": 1263,
+          "distinct_users": 779,
+          "ga4_sessions": 829,
+          "page_views": 0,
+          "single_page_sessions": 195,
+          "multi_page_sessions": 632,
+          "zero_page_sessions": 2,
+          "single_page_session_rate": 23.52,
+          "engagement_minutes": 4.35,
+          "recorded_engagement_events": 1095,
+          "avg_engagement_sec_recorded": 0.24,
+          "avg_engagement_sec_per_session": 0.31,
+          "event_name": "view_promotion"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/",
+            "events": 1132,
+            "page_views": 0,
+            "distinct_users": 747,
+            "ga4_sessions": 793
+          },
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/store.html",
+            "events": 131,
+            "page_views": 0,
+            "distinct_users": 95,
+            "ga4_sessions": 97
+          }
+        ]
+      },
+      "view_search_results": {
+        "summary": {
+          "events": 194,
+          "distinct_users": 105,
+          "ga4_sessions": 109,
+          "page_views": 0,
+          "single_page_sessions": 4,
+          "multi_page_sessions": 105,
+          "zero_page_sessions": 0,
+          "single_page_session_rate": 3.67,
+          "engagement_minutes": 0.57,
+          "recorded_engagement_events": 185,
+          "avg_engagement_sec_recorded": 0.18,
+          "avg_engagement_sec_per_session": 0.31,
+          "event_name": "view_search_results"
+        },
+        "top_locations": [
+          {
+            "page_location": "https://shop.googlemerchandisestore.com/asearch.html",
+            "events": 194,
+            "page_views": 0,
+            "distinct_users": 105,
+            "ga4_sessions": 109
+          }
+        ]
+      }
+    },
+    "per_location_slices": {
+      "https://shop.googlemerchandisestore.com/": {
+        "summary": {
+          "events": 4589,
+          "distinct_users": 777,
+          "ga4_sessions": 865,
+          "page_views": 1143,
+          "single_page_sessions": 203,
+          "multi_page_sessions": 610,
+          "zero_page_sessions": 52,
+          "single_page_session_rate": 23.47,
+          "engagement_minutes": 267.88,
+          "recorded_engagement_events": 2169,
+          "avg_engagement_sec_recorded": 7.41,
+          "avg_engagement_sec_per_session": 18.58
+        },
+        "event_types": [
+          {
+            "events": 1143,
+            "distinct_users": 754,
+            "ga4_sessions": 802,
+            "page_views": 1143,
+            "single_page_sessions": 200,
+            "multi_page_sessions": 602,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 24.94,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 1132,
+            "distinct_users": 747,
+            "ga4_sessions": 793,
+            "page_views": 0,
+            "single_page_sessions": 191,
+            "multi_page_sessions": 600,
+            "zero_page_sessions": 2,
+            "single_page_session_rate": 24.09,
+            "engagement_minutes": 3.98,
+            "recorded_engagement_events": 968,
+            "avg_engagement_sec_recorded": 0.25,
+            "avg_engagement_sec_per_session": 0.3,
+            "event_name": "view_promotion"
+          },
+          {
+            "events": 972,
+            "distinct_users": 667,
+            "ga4_sessions": 691,
+            "page_views": 0,
+            "single_page_sessions": 82,
+            "multi_page_sessions": 559,
+            "zero_page_sessions": 50,
+            "single_page_session_rate": 11.87,
+            "engagement_minutes": 184.82,
+            "recorded_engagement_events": 910,
+            "avg_engagement_sec_recorded": 12.19,
+            "avg_engagement_sec_per_session": 16.05,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 612,
+            "distinct_users": 552,
+            "ga4_sessions": 612,
+            "page_views": 0,
+            "single_page_sessions": 196,
+            "multi_page_sessions": 366,
+            "zero_page_sessions": 50,
+            "single_page_session_rate": 32.03,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 429,
+            "distinct_users": 429,
+            "ga4_sessions": 429,
+            "page_views": 0,
+            "single_page_sessions": 142,
+            "multi_page_sessions": 287,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 33.1,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          },
+          {
+            "events": 257,
+            "distinct_users": 236,
+            "ga4_sessions": 243,
+            "page_views": 0,
+            "single_page_sessions": 49,
+            "multi_page_sessions": 193,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 20.16,
+            "engagement_minutes": 62.1,
+            "recorded_engagement_events": 248,
+            "avg_engagement_sec_recorded": 15.02,
+            "avg_engagement_sec_per_session": 15.33,
+            "event_name": "scroll"
+          },
+          {
+            "events": 44,
+            "distinct_users": 41,
+            "ga4_sessions": 41,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 40,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 2.44,
+            "engagement_minutes": 16.98,
+            "recorded_engagement_events": 43,
+            "avg_engagement_sec_recorded": 23.7,
+            "avg_engagement_sec_per_session": 24.86,
+            "event_name": "select_promotion"
+          }
+        ]
+      },
+      "https://www.googlemerchandisestore.com/": {
+        "summary": {
+          "events": 2848,
+          "distinct_users": 556,
+          "ga4_sessions": 579,
+          "page_views": 678,
+          "single_page_sessions": 325,
+          "multi_page_sessions": 243,
+          "zero_page_sessions": 11,
+          "single_page_session_rate": 56.13,
+          "engagement_minutes": 86.45,
+          "recorded_engagement_events": 1077,
+          "avg_engagement_sec_recorded": 4.82,
+          "avg_engagement_sec_per_session": 8.96
+        },
+        "event_types": [
+          {
+            "events": 678,
+            "distinct_users": 550,
+            "ga4_sessions": 568,
+            "page_views": 678,
+            "single_page_sessions": 325,
+            "multi_page_sessions": 243,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 57.22,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 596,
+            "distinct_users": 497,
+            "ga4_sessions": 514,
+            "page_views": 0,
+            "single_page_sessions": 286,
+            "multi_page_sessions": 227,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 55.64,
+            "engagement_minutes": 8.62,
+            "recorded_engagement_events": 504,
+            "avg_engagement_sec_recorded": 1.03,
+            "avg_engagement_sec_per_session": 1.01,
+            "event_name": "scroll"
+          },
+          {
+            "events": 581,
+            "distinct_users": 488,
+            "ga4_sessions": 502,
+            "page_views": 0,
+            "single_page_sessions": 265,
+            "multi_page_sessions": 226,
+            "zero_page_sessions": 11,
+            "single_page_session_rate": 52.79,
+            "engagement_minutes": 77.83,
+            "recorded_engagement_events": 572,
+            "avg_engagement_sec_recorded": 8.16,
+            "avg_engagement_sec_per_session": 9.3,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 548,
+            "distinct_users": 528,
+            "ga4_sessions": 548,
+            "page_views": 0,
+            "single_page_sessions": 324,
+            "multi_page_sessions": 215,
+            "zero_page_sessions": 9,
+            "single_page_session_rate": 59.12,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 444,
+            "distinct_users": 444,
+            "ga4_sessions": 444,
+            "page_views": 0,
+            "single_page_sessions": 264,
+            "multi_page_sessions": 180,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 59.46,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          },
+          {
+            "events": 1,
+            "distinct_users": 1,
+            "ga4_sessions": 1,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 0,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 100.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 1,
+            "avg_engagement_sec_recorded": 0.02,
+            "avg_engagement_sec_per_session": 0.02,
+            "event_name": "click"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/basket.html": {
+        "summary": {
+          "events": 1129,
+          "distinct_users": 210,
+          "ga4_sessions": 226,
+          "page_views": 473,
+          "single_page_sessions": 11,
+          "multi_page_sessions": 209,
+          "zero_page_sessions": 6,
+          "single_page_session_rate": 4.87,
+          "engagement_minutes": 88.12,
+          "recorded_engagement_events": 614,
+          "avg_engagement_sec_recorded": 8.61,
+          "avg_engagement_sec_per_session": 23.4
+        },
+        "event_types": [
+          {
+            "events": 473,
+            "distinct_users": 208,
+            "ga4_sessions": 219,
+            "page_views": 473,
+            "single_page_sessions": 11,
+            "multi_page_sessions": 208,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 5.02,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 445,
+            "distinct_users": 194,
+            "ga4_sessions": 204,
+            "page_views": 0,
+            "single_page_sessions": 3,
+            "multi_page_sessions": 196,
+            "zero_page_sessions": 5,
+            "single_page_session_rate": 1.47,
+            "engagement_minutes": 69.48,
+            "recorded_engagement_events": 437,
+            "avg_engagement_sec_recorded": 9.54,
+            "avg_engagement_sec_per_session": 20.44,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 181,
+            "distinct_users": 105,
+            "ga4_sessions": 113,
+            "page_views": 0,
+            "single_page_sessions": 3,
+            "multi_page_sessions": 109,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 2.65,
+            "engagement_minutes": 18.64,
+            "recorded_engagement_events": 177,
+            "avg_engagement_sec_recorded": 6.32,
+            "avg_engagement_sec_per_session": 9.9,
+            "event_name": "scroll"
+          },
+          {
+            "events": 22,
+            "distinct_users": 21,
+            "ga4_sessions": 22,
+            "page_views": 0,
+            "single_page_sessions": 9,
+            "multi_page_sessions": 7,
+            "zero_page_sessions": 6,
+            "single_page_session_rate": 40.91,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 8,
+            "distinct_users": 8,
+            "ga4_sessions": 8,
+            "page_views": 0,
+            "single_page_sessions": 6,
+            "multi_page_sessions": 2,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 75.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/signin.html": {
+        "summary": {
+          "events": 884,
+          "distinct_users": 212,
+          "ga4_sessions": 223,
+          "page_views": 382,
+          "single_page_sessions": 10,
+          "multi_page_sessions": 210,
+          "zero_page_sessions": 3,
+          "single_page_session_rate": 4.48,
+          "engagement_minutes": 63.1,
+          "recorded_engagement_events": 463,
+          "avg_engagement_sec_recorded": 8.18,
+          "avg_engagement_sec_per_session": 16.98
+        },
+        "event_types": [
+          {
+            "events": 382,
+            "distinct_users": 209,
+            "ga4_sessions": 220,
+            "page_views": 382,
+            "single_page_sessions": 10,
+            "multi_page_sessions": 210,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 4.55,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 357,
+            "distinct_users": 203,
+            "ga4_sessions": 209,
+            "page_views": 0,
+            "single_page_sessions": 3,
+            "multi_page_sessions": 203,
+            "zero_page_sessions": 3,
+            "single_page_session_rate": 1.44,
+            "engagement_minutes": 58.91,
+            "recorded_engagement_events": 354,
+            "avg_engagement_sec_recorded": 9.99,
+            "avg_engagement_sec_per_session": 16.91,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 110,
+            "distinct_users": 81,
+            "ga4_sessions": 86,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 85,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 1.16,
+            "engagement_minutes": 4.18,
+            "recorded_engagement_events": 109,
+            "avg_engagement_sec_recorded": 2.3,
+            "avg_engagement_sec_per_session": 2.92,
+            "event_name": "scroll"
+          },
+          {
+            "events": 30,
+            "distinct_users": 27,
+            "ga4_sessions": 30,
+            "page_views": 0,
+            "single_page_sessions": 10,
+            "multi_page_sessions": 17,
+            "zero_page_sessions": 3,
+            "single_page_session_rate": 33.33,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 5,
+            "distinct_users": 5,
+            "ga4_sessions": 5,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 4,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 20.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/store.html": {
+        "summary": {
+          "events": 1025,
+          "distinct_users": 193,
+          "ga4_sessions": 198,
+          "page_views": 340,
+          "single_page_sessions": 16,
+          "multi_page_sessions": 178,
+          "zero_page_sessions": 4,
+          "single_page_session_rate": 8.08,
+          "engagement_minutes": 134.91,
+          "recorded_engagement_events": 636,
+          "avg_engagement_sec_recorded": 12.73,
+          "avg_engagement_sec_per_session": 40.88
+        },
+        "event_types": [
+          {
+            "events": 340,
+            "distinct_users": 190,
+            "ga4_sessions": 193,
+            "page_views": 340,
+            "single_page_sessions": 16,
+            "multi_page_sessions": 177,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 8.29,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 297,
+            "distinct_users": 161,
+            "ga4_sessions": 164,
+            "page_views": 0,
+            "single_page_sessions": 2,
+            "multi_page_sessions": 158,
+            "zero_page_sessions": 4,
+            "single_page_session_rate": 1.22,
+            "engagement_minutes": 71.6,
+            "recorded_engagement_events": 293,
+            "avg_engagement_sec_recorded": 14.66,
+            "avg_engagement_sec_per_session": 26.2,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 131,
+            "distinct_users": 95,
+            "ga4_sessions": 97,
+            "page_views": 0,
+            "single_page_sessions": 4,
+            "multi_page_sessions": 93,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 4.12,
+            "engagement_minutes": 0.37,
+            "recorded_engagement_events": 127,
+            "avg_engagement_sec_recorded": 0.18,
+            "avg_engagement_sec_per_session": 0.23,
+            "event_name": "view_promotion"
+          },
+          {
+            "events": 119,
+            "distinct_users": 81,
+            "ga4_sessions": 81,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 79,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 1.23,
+            "engagement_minutes": 25.65,
+            "recorded_engagement_events": 117,
+            "avg_engagement_sec_recorded": 13.15,
+            "avg_engagement_sec_per_session": 19.0,
+            "event_name": "scroll"
+          },
+          {
+            "events": 86,
+            "distinct_users": 30,
+            "ga4_sessions": 31,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 31,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 35.4,
+            "recorded_engagement_events": 86,
+            "avg_engagement_sec_recorded": 24.7,
+            "avg_engagement_sec_per_session": 68.52,
+            "event_name": "view_item"
+          },
+          {
+            "events": 25,
+            "distinct_users": 24,
+            "ga4_sessions": 25,
+            "page_views": 0,
+            "single_page_sessions": 15,
+            "multi_page_sessions": 6,
+            "zero_page_sessions": 4,
+            "single_page_session_rate": 60.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 14,
+            "distinct_users": 14,
+            "ga4_sessions": 14,
+            "page_views": 0,
+            "single_page_sessions": 10,
+            "multi_page_sessions": 4,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 71.43,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          },
+          {
+            "events": 13,
+            "distinct_users": 13,
+            "ga4_sessions": 13,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 13,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 1.89,
+            "recorded_engagement_events": 13,
+            "avg_engagement_sec_recorded": 8.73,
+            "avg_engagement_sec_per_session": 8.73,
+            "event_name": "select_promotion"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/Google+Redesign/Lifestyle/Drinkware": {
+        "summary": {
+          "events": 938,
+          "distinct_users": 264,
+          "ga4_sessions": 277,
+          "page_views": 294,
+          "single_page_sessions": 166,
+          "multi_page_sessions": 100,
+          "zero_page_sessions": 11,
+          "single_page_session_rate": 59.93,
+          "engagement_minutes": 177.5,
+          "recorded_engagement_events": 289,
+          "avg_engagement_sec_recorded": 36.85,
+          "avg_engagement_sec_per_session": 38.45
+        },
+        "event_types": [
+          {
+            "events": 294,
+            "distinct_users": 259,
+            "ga4_sessions": 266,
+            "page_views": 294,
+            "single_page_sessions": 166,
+            "multi_page_sessions": 100,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 62.41,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 194,
+            "distinct_users": 178,
+            "ga4_sessions": 178,
+            "page_views": 0,
+            "single_page_sessions": 80,
+            "multi_page_sessions": 88,
+            "zero_page_sessions": 10,
+            "single_page_session_rate": 44.94,
+            "engagement_minutes": 144.91,
+            "recorded_engagement_events": 184,
+            "avg_engagement_sec_recorded": 47.25,
+            "avg_engagement_sec_per_session": 48.84,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 188,
+            "distinct_users": 178,
+            "ga4_sessions": 188,
+            "page_views": 0,
+            "single_page_sessions": 165,
+            "multi_page_sessions": 13,
+            "zero_page_sessions": 10,
+            "single_page_session_rate": 87.77,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 155,
+            "distinct_users": 155,
+            "ga4_sessions": 155,
+            "page_views": 0,
+            "single_page_sessions": 143,
+            "multi_page_sessions": 12,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 92.26,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          },
+          {
+            "events": 55,
+            "distinct_users": 47,
+            "ga4_sessions": 48,
+            "page_views": 0,
+            "single_page_sessions": 3,
+            "multi_page_sessions": 45,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 6.25,
+            "engagement_minutes": 22.52,
+            "recorded_engagement_events": 55,
+            "avg_engagement_sec_recorded": 24.57,
+            "avg_engagement_sec_per_session": 28.15,
+            "event_name": "scroll"
+          },
+          {
+            "events": 50,
+            "distinct_users": 16,
+            "ga4_sessions": 16,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 16,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 10.07,
+            "recorded_engagement_events": 50,
+            "avg_engagement_sec_recorded": 12.09,
+            "avg_engagement_sec_per_session": 37.77,
+            "event_name": "view_item"
+          },
+          {
+            "events": 1,
+            "distinct_users": 1,
+            "ga4_sessions": 1,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 0,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "click"
+          },
+          {
+            "events": 1,
+            "distinct_users": 1,
+            "ga4_sessions": 1,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 0,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 100.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "view_item_list"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel": {
+        "summary": {
+          "events": 885,
+          "distinct_users": 175,
+          "ga4_sessions": 185,
+          "page_views": 264,
+          "single_page_sessions": 29,
+          "multi_page_sessions": 149,
+          "zero_page_sessions": 7,
+          "single_page_session_rate": 15.68,
+          "engagement_minutes": 195.2,
+          "recorded_engagement_events": 493,
+          "avg_engagement_sec_recorded": 23.76,
+          "avg_engagement_sec_per_session": 63.31
+        },
+        "event_types": [
+          {
+            "events": 264,
+            "distinct_users": 174,
+            "ga4_sessions": 178,
+            "page_views": 264,
+            "single_page_sessions": 29,
+            "multi_page_sessions": 149,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 16.29,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 223,
+            "distinct_users": 144,
+            "ga4_sessions": 145,
+            "page_views": 0,
+            "single_page_sessions": 12,
+            "multi_page_sessions": 127,
+            "zero_page_sessions": 6,
+            "single_page_session_rate": 8.28,
+            "engagement_minutes": 83.54,
+            "recorded_engagement_events": 218,
+            "avg_engagement_sec_recorded": 22.99,
+            "avg_engagement_sec_per_session": 34.57,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 182,
+            "distinct_users": 51,
+            "ga4_sessions": 51,
+            "page_views": 0,
+            "single_page_sessions": 2,
+            "multi_page_sessions": 47,
+            "zero_page_sessions": 2,
+            "single_page_session_rate": 3.92,
+            "engagement_minutes": 71.33,
+            "recorded_engagement_events": 175,
+            "avg_engagement_sec_recorded": 24.46,
+            "avg_engagement_sec_per_session": 83.92,
+            "event_name": "view_item"
+          },
+          {
+            "events": 105,
+            "distinct_users": 68,
+            "ga4_sessions": 69,
+            "page_views": 0,
+            "single_page_sessions": 9,
+            "multi_page_sessions": 60,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 13.04,
+            "engagement_minutes": 40.33,
+            "recorded_engagement_events": 100,
+            "avg_engagement_sec_recorded": 24.2,
+            "avg_engagement_sec_per_session": 35.07,
+            "event_name": "scroll"
+          },
+          {
+            "events": 64,
+            "distinct_users": 59,
+            "ga4_sessions": 64,
+            "page_views": 0,
+            "single_page_sessions": 25,
+            "multi_page_sessions": 33,
+            "zero_page_sessions": 6,
+            "single_page_session_rate": 39.06,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 38,
+            "distinct_users": 38,
+            "ga4_sessions": 38,
+            "page_views": 0,
+            "single_page_sessions": 14,
+            "multi_page_sessions": 24,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 36.84,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          },
+          {
+            "events": 5,
+            "distinct_users": 1,
+            "ga4_sessions": 1,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 1,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "view_item_list"
+          },
+          {
+            "events": 4,
+            "distinct_users": 1,
+            "ga4_sessions": 1,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 1,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "add_to_cart"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/Google Redesign/Lifestyle/Drinkware": {
+        "summary": {
+          "events": 1015,
+          "distinct_users": 263,
+          "ga4_sessions": 272,
+          "page_views": 261,
+          "single_page_sessions": 258,
+          "multi_page_sessions": 2,
+          "zero_page_sessions": 12,
+          "single_page_session_rate": 94.85,
+          "engagement_minutes": 1348.11,
+          "recorded_engagement_events": 210,
+          "avg_engagement_sec_recorded": 385.17,
+          "avg_engagement_sec_per_session": 297.38
+        },
+        "event_types": [
+          {
+            "events": 272,
+            "distinct_users": 263,
+            "ga4_sessions": 272,
+            "page_views": 0,
+            "single_page_sessions": 258,
+            "multi_page_sessions": 2,
+            "zero_page_sessions": 12,
+            "single_page_session_rate": 94.85,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 261,
+            "distinct_users": 260,
+            "ga4_sessions": 260,
+            "page_views": 261,
+            "single_page_sessions": 258,
+            "multi_page_sessions": 2,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 99.23,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 260,
+            "distinct_users": 260,
+            "ga4_sessions": 260,
+            "page_views": 0,
+            "single_page_sessions": 258,
+            "multi_page_sessions": 2,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 99.23,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          },
+          {
+            "events": 222,
+            "distinct_users": 220,
+            "ga4_sessions": 220,
+            "page_views": 0,
+            "single_page_sessions": 206,
+            "multi_page_sessions": 2,
+            "zero_page_sessions": 12,
+            "single_page_session_rate": 93.64,
+            "engagement_minutes": 1348.11,
+            "recorded_engagement_events": 210,
+            "avg_engagement_sec_recorded": 385.17,
+            "avg_engagement_sec_per_session": 367.67,
+            "event_name": "user_engagement"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Mens": {
+        "summary": {
+          "events": 863,
+          "distinct_users": 174,
+          "ga4_sessions": 183,
+          "page_views": 257,
+          "single_page_sessions": 13,
+          "multi_page_sessions": 164,
+          "zero_page_sessions": 6,
+          "single_page_session_rate": 7.1,
+          "engagement_minutes": 177.14,
+          "recorded_engagement_events": 542,
+          "avg_engagement_sec_recorded": 19.61,
+          "avg_engagement_sec_per_session": 58.08
+        },
+        "event_types": [
+          {
+            "events": 257,
+            "distinct_users": 170,
+            "ga4_sessions": 174,
+            "page_views": 257,
+            "single_page_sessions": 12,
+            "multi_page_sessions": 162,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 6.9,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 237,
+            "distinct_users": 158,
+            "ga4_sessions": 161,
+            "page_views": 0,
+            "single_page_sessions": 4,
+            "multi_page_sessions": 151,
+            "zero_page_sessions": 6,
+            "single_page_session_rate": 2.48,
+            "engagement_minutes": 66.35,
+            "recorded_engagement_events": 229,
+            "avg_engagement_sec_recorded": 17.38,
+            "avg_engagement_sec_per_session": 24.73,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 198,
+            "distinct_users": 76,
+            "ga4_sessions": 77,
+            "page_views": 0,
+            "single_page_sessions": 2,
+            "multi_page_sessions": 75,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 2.6,
+            "engagement_minutes": 72.79,
+            "recorded_engagement_events": 198,
+            "avg_engagement_sec_recorded": 22.06,
+            "avg_engagement_sec_per_session": 56.72,
+            "event_name": "view_item"
+          },
+          {
+            "events": 116,
+            "distinct_users": 91,
+            "ga4_sessions": 94,
+            "page_views": 0,
+            "single_page_sessions": 5,
+            "multi_page_sessions": 89,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 5.32,
+            "engagement_minutes": 38.0,
+            "recorded_engagement_events": 115,
+            "avg_engagement_sec_recorded": 19.83,
+            "avg_engagement_sec_per_session": 24.25,
+            "event_name": "scroll"
+          },
+          {
+            "events": 34,
+            "distinct_users": 33,
+            "ga4_sessions": 34,
+            "page_views": 0,
+            "single_page_sessions": 12,
+            "multi_page_sessions": 17,
+            "zero_page_sessions": 5,
+            "single_page_session_rate": 35.29,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 21,
+            "distinct_users": 21,
+            "ga4_sessions": 21,
+            "page_views": 0,
+            "single_page_sessions": 8,
+            "multi_page_sessions": 13,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 38.1,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          }
+        ]
+      },
+      "https://shop.googlemerchandisestore.com/Google+Redesign/Apparel/Hats": {
+        "summary": {
+          "events": 677,
+          "distinct_users": 134,
+          "ga4_sessions": 142,
+          "page_views": 231,
+          "single_page_sessions": 7,
+          "multi_page_sessions": 131,
+          "zero_page_sessions": 4,
+          "single_page_session_rate": 4.93,
+          "engagement_minutes": 54.48,
+          "recorded_engagement_events": 418,
+          "avg_engagement_sec_recorded": 7.82,
+          "avg_engagement_sec_per_session": 23.02
+        },
+        "event_types": [
+          {
+            "events": 231,
+            "distinct_users": 132,
+            "ga4_sessions": 136,
+            "page_views": 231,
+            "single_page_sessions": 6,
+            "multi_page_sessions": 130,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 4.41,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "page_view"
+          },
+          {
+            "events": 225,
+            "distinct_users": 128,
+            "ga4_sessions": 131,
+            "page_views": 0,
+            "single_page_sessions": 2,
+            "multi_page_sessions": 125,
+            "zero_page_sessions": 4,
+            "single_page_session_rate": 1.53,
+            "engagement_minutes": 35.48,
+            "recorded_engagement_events": 220,
+            "avg_engagement_sec_recorded": 9.68,
+            "avg_engagement_sec_per_session": 16.25,
+            "event_name": "user_engagement"
+          },
+          {
+            "events": 173,
+            "distinct_users": 94,
+            "ga4_sessions": 95,
+            "page_views": 0,
+            "single_page_sessions": 0,
+            "multi_page_sessions": 94,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 0.0,
+            "engagement_minutes": 14.14,
+            "recorded_engagement_events": 173,
+            "avg_engagement_sec_recorded": 4.9,
+            "avg_engagement_sec_per_session": 8.93,
+            "event_name": "view_item"
+          },
+          {
+            "events": 26,
+            "distinct_users": 25,
+            "ga4_sessions": 25,
+            "page_views": 0,
+            "single_page_sessions": 1,
+            "multi_page_sessions": 23,
+            "zero_page_sessions": 1,
+            "single_page_session_rate": 4.0,
+            "engagement_minutes": 4.85,
+            "recorded_engagement_events": 25,
+            "avg_engagement_sec_recorded": 11.65,
+            "avg_engagement_sec_per_session": 11.65,
+            "event_name": "scroll"
+          },
+          {
+            "events": 16,
+            "distinct_users": 13,
+            "ga4_sessions": 16,
+            "page_views": 0,
+            "single_page_sessions": 6,
+            "multi_page_sessions": 6,
+            "zero_page_sessions": 4,
+            "single_page_session_rate": 37.5,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "session_start"
+          },
+          {
+            "events": 6,
+            "distinct_users": 6,
+            "ga4_sessions": 6,
+            "page_views": 0,
+            "single_page_sessions": 3,
+            "multi_page_sessions": 3,
+            "zero_page_sessions": 0,
+            "single_page_session_rate": 50.0,
+            "engagement_minutes": 0.0,
+            "recorded_engagement_events": 0,
+            "avg_engagement_sec_recorded": 0.0,
+            "avg_engagement_sec_per_session": 0.0,
+            "event_name": "first_visit"
+          }
+        ]
+      }
+    }
+  },
+  "conversion_analysis": {
+    "stages": [
+      {
+        "order": 1,
+        "event_name": "view_item",
+        "stage_label": "1. View Item",
+        "ga4_sessions": 537,
+        "events": 3380,
+        "distinct_users": 516,
+        "engagement_minutes": 454.23,
+        "pct_of_view_item": 100.0,
+        "pct_of_all_sessions": 20.46,
+        "is_anomaly": false
+      },
+      {
+        "order": 2,
+        "event_name": "add_to_cart",
+        "stage_label": "2. Add to Cart",
+        "ga4_sessions": 1,
+        "events": 4,
+        "distinct_users": 1,
+        "engagement_minutes": 0.0,
+        "pct_of_view_item": 0.19,
+        "pct_of_all_sessions": 0.04,
+        "is_anomaly": true
+      },
+      {
+        "order": 3,
+        "event_name": "begin_checkout",
+        "stage_label": "3. Begin Checkout",
+        "ga4_sessions": 95,
+        "events": 127,
+        "distinct_users": 91,
+        "engagement_minutes": 0.0,
+        "pct_of_view_item": 17.69,
+        "pct_of_all_sessions": 3.62,
+        "is_anomaly": false
+      },
+      {
+        "order": 4,
+        "event_name": "add_shipping_info",
+        "stage_label": "4. Add Shipping Info",
+        "ga4_sessions": 95,
+        "events": 127,
+        "distinct_users": 91,
+        "engagement_minutes": 0.02,
+        "pct_of_view_item": 17.69,
+        "pct_of_all_sessions": 3.62,
+        "is_anomaly": false
+      },
+      {
+        "order": 5,
+        "event_name": "add_payment_info",
+        "stage_label": "5. Add Payment Info",
+        "ga4_sessions": 29,
+        "events": 73,
+        "distinct_users": 26,
+        "engagement_minutes": 0.0,
+        "pct_of_view_item": 5.4,
+        "pct_of_all_sessions": 1.1,
+        "is_anomaly": false
+      },
+      {
+        "order": 6,
+        "event_name": "purchase",
+        "stage_label": "6. Purchase",
+        "ga4_sessions": 13,
+        "events": 14,
+        "distinct_users": 13,
+        "engagement_minutes": 0.05,
+        "pct_of_view_item": 2.42,
+        "pct_of_all_sessions": 0.5,
+        "is_anomaly": false
+      }
+    ]
+  }
+}

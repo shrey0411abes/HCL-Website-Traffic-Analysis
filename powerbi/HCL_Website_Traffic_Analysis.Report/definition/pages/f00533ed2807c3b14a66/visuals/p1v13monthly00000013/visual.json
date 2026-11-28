@@ -1,0 +1,283 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "p1v13monthly00000013",
+  "position": {
+    "x": 969,
+    "y": 684,
+    "z": 13,
+    "height": 336,
+    "width": 919,
+    "tabOrder": 13
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "daily_website_traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "traffic_date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Year"
+                }
+              },
+              "queryRef": "daily_website_traffic.traffic_date.Variation.Date Hierarchy.Year",
+              "nativeQueryRef": "traffic_date Year",
+              "displayName": "Year"
+            },
+            {
+              "field": {
+                "HierarchyLevel": {
+                  "Expression": {
+                    "Hierarchy": {
+                      "Expression": {
+                        "PropertyVariationSource": {
+                          "Expression": {
+                            "SourceRef": {
+                              "Entity": "daily_website_traffic"
+                            }
+                          },
+                          "Name": "Variation",
+                          "Property": "traffic_date"
+                        }
+                      },
+                      "Hierarchy": "Date Hierarchy"
+                    }
+                  },
+                  "Level": "Month"
+                }
+              },
+              "queryRef": "daily_website_traffic.traffic_date.Variation.Date Hierarchy.Month",
+              "nativeQueryRef": "traffic_date Month",
+              "displayName": "Month"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Days in Selection"
+                }
+              },
+              "queryRef": "daily_website_traffic.Days in Selection",
+              "nativeQueryRef": "Days",
+              "displayName": "Days"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Total Events"
+                }
+              },
+              "queryRef": "daily_website_traffic.Total Events",
+              "nativeQueryRef": "Total Events"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Total Page Views"
+                }
+              },
+              "queryRef": "daily_website_traffic.Total Page Views",
+              "nativeQueryRef": "Total Page Views"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Total Users (Daily Sum)"
+                }
+              },
+              "queryRef": "daily_website_traffic.Total Users (Daily Sum)",
+              "nativeQueryRef": "Users (Daily Sum)",
+              "displayName": "Users (Daily Sum)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Total Sessions (Daily Sum)"
+                }
+              },
+              "queryRef": "daily_website_traffic.Total Sessions (Daily Sum)",
+              "nativeQueryRef": "Sessions (Daily Sum)",
+              "displayName": "Sessions (Daily Sum)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Average Daily Users"
+                }
+              },
+              "queryRef": "daily_website_traffic.Average Daily Users",
+              "nativeQueryRef": "Avg Users",
+              "displayName": "Avg Users"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "daily_website_traffic"
+                    }
+                  },
+                  "Property": "Average Daily Sessions"
+                }
+              },
+              "queryRef": "daily_website_traffic.Average Daily Sessions",
+              "nativeQueryRef": "Avg Sessions",
+              "displayName": "Avg Sessions"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Monthly Traffic Summary (Click Any Row to Filter)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Chronological by Year & Month | Daily user and session sums are daily-grain totals'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D9D2C5'"
+                    }
+                  }
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

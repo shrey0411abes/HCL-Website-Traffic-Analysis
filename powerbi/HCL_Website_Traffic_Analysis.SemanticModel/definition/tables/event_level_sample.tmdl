@@ -1,6 +1,231 @@
 table event_level_sample
 	lineageTag: 83b8ac4d-deea-4082-acb2-af23a779c668
 
+	measure 'Sample Total Events' = COUNTROWS('event_level_sample')
+		formatString: #,0
+		displayFolder: Sample Overview (1-Day Only)
+		lineageTag: b2000001-0001-4000-8000-000000000001
+
+	measure 'Sample Page Views' = CALCULATE(COUNTROWS('event_level_sample'), KEEPFILTERS('event_level_sample'[event_name] = "page_view"))
+		formatString: #,0
+		displayFolder: Sample Overview (1-Day Only)
+		lineageTag: b2000001-0001-4000-8000-000000000002
+
+	measure 'Sample Distinct Users' = DISTINCTCOUNT('event_level_sample'[user_pseudo_id])
+		formatString: #,0
+		displayFolder: Sample Overview (1-Day Only)
+		lineageTag: b2000001-0001-4000-8000-000000000003
+
+	measure 'Sample GA4 Sessions' =
+			COUNTROWS(
+				SUMMARIZE(
+					'event_level_sample',
+					'event_level_sample'[user_pseudo_id],
+					'event_level_sample'[ga_session_id]
+				)
+			)
+		formatString: #,0
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000004
+
+	measure 'Sample Events per GA4 Session' = DIVIDE([Sample Total Events], [Sample GA4 Sessions], 0)
+		formatString: 0.00
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000005
+
+	measure 'Sample Page Views per GA4 Session' = DIVIDE([Sample Page Views], [Sample GA4 Sessions], 0)
+		formatString: 0.00
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000006
+
+	measure 'Sample Single-Page Sessions' =
+			VAR _Sessions =
+				ADDCOLUMNS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					),
+					"@PageViews",
+						CALCULATE(
+							COUNTROWS('event_level_sample'),
+							'event_level_sample'[event_name] = "page_view"
+						)
+				)
+			RETURN
+				COUNTROWS(FILTER(_Sessions, [@PageViews] = 1))
+		formatString: #,0
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000007
+
+	measure 'Sample Multi-Page Sessions' =
+			VAR _Sessions =
+				ADDCOLUMNS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					),
+					"@PageViews",
+						CALCULATE(
+							COUNTROWS('event_level_sample'),
+							'event_level_sample'[event_name] = "page_view"
+						)
+				)
+			RETURN
+				COUNTROWS(FILTER(_Sessions, [@PageViews] > 1))
+		formatString: #,0
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000008
+
+	measure 'Sample Zero-Page Sessions' =
+			VAR _Sessions =
+				ADDCOLUMNS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					),
+					"@PageViews",
+						CALCULATE(
+							COUNTROWS('event_level_sample'),
+							'event_level_sample'[event_name] = "page_view"
+						)
+				)
+			RETURN
+				COUNTROWS(FILTER(_Sessions, [@PageViews] = 0))
+		formatString: #,0
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000009
+
+	measure 'Sample Single-Page Session Rate' = DIVIDE([Sample Single-Page Sessions], [Sample GA4 Sessions], 0)
+		formatString: 0.00%
+		displayFolder: Session Behaviour (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000010
+
+	measure 'Sample Total Engagement Minutes' = DIVIDE(SUM('event_level_sample'[engagement_time_msec]), 60000, 0)
+		formatString: #,0.0
+		displayFolder: Engagement (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000011
+
+	measure 'Sample Avg Engagement Sec (Recorded)' = DIVIDE(AVERAGE('event_level_sample'[engagement_time_msec]), 1000, 0)
+		formatString: 0.00
+		displayFolder: Engagement (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000012
+
+	measure 'Sample Avg Engagement Sec per Session' = DIVIDE(DIVIDE(SUM('event_level_sample'[engagement_time_msec]), 1000, 0), [Sample GA4 Sessions], 0)
+		formatString: 0.00
+		displayFolder: Engagement (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000013
+
+	measure 'Funnel Sessions - View Item' =
+			CALCULATE(
+				COUNTROWS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					)
+				),
+				'event_level_sample'[event_name] = "view_item"
+			)
+		formatString: #,0
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000014
+
+	measure 'Funnel Sessions - Add to Cart' =
+			CALCULATE(
+				COUNTROWS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					)
+				),
+				'event_level_sample'[event_name] = "add_to_cart"
+			)
+		formatString: #,0
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000015
+
+	measure 'Funnel Sessions - Begin Checkout' =
+			CALCULATE(
+				COUNTROWS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					)
+				),
+				'event_level_sample'[event_name] = "begin_checkout"
+			)
+		formatString: #,0
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000016
+
+	measure 'Funnel Sessions - Add Shipping Info' =
+			CALCULATE(
+				COUNTROWS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					)
+				),
+				'event_level_sample'[event_name] = "add_shipping_info"
+			)
+		formatString: #,0
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000017
+
+	measure 'Funnel Sessions - Add Payment Info' =
+			CALCULATE(
+				COUNTROWS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					)
+				),
+				'event_level_sample'[event_name] = "add_payment_info"
+			)
+		formatString: #,0
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000018
+
+	measure 'Funnel Sessions - Purchase' =
+			CALCULATE(
+				COUNTROWS(
+					SUMMARIZE(
+						'event_level_sample',
+						'event_level_sample'[user_pseudo_id],
+						'event_level_sample'[ga_session_id]
+					)
+				),
+				'event_level_sample'[event_name] = "purchase"
+			)
+		formatString: #,0
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000019
+
+	measure 'Sample Purchase Session Rate' = DIVIDE([Funnel Sessions - Purchase], [Sample GA4 Sessions], 0)
+		formatString: 0.00%
+		displayFolder: Conversion Event-Presence (1-Day Sample)
+		lineageTag: b2000001-0001-4000-8000-000000000020
+
+	measure 'Sample Event Focus Subtitle' =
+			IF(
+				ISFILTERED('event_level_sample'[event_name]),
+				"Active Event Filter: " & CONCATENATEX(VALUES('event_level_sample'[event_name]), 'event_level_sample'[event_name], ", ") & " — Filtered page_view distribution (1 Nov 2020)",
+				"Filtered to page_view events | Click an event bar to cross-filter URLs (358 raw URLs)"
+			)
+		displayFolder: UI & Dynamic Context
+		lineageTag: b2000001-0001-4000-8000-000000000021
+
+	measure 'Conversion Stage Bar Color' = IF(SELECTEDVALUE('event_level_sample'[event_name]) = "add_to_cart", "#8B5CF6", "#1F3D2B")
+		displayFolder: UI & Dynamic Context
+		lineageTag: b2000001-0001-4000-8000-000000000022
+
 	column event_timestamp
 		dataType: int64
 		formatString: 0
@@ -72,7 +297,7 @@ table event_level_sample
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents("C:\Users\shrey\Downloads\event_level_sample.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    Source = Csv.Document(File.Contents("C:\Users\shrey\OneDrive\Documents\HCL-Website-Traffic-Analysis\data\event_level_sample.csv"),[Delimiter=",", Columns=7, Encoding=1252, QuoteStyle=QuoteStyle.None]),
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
 				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"user_pseudo_id", type text}}),
 				    #"Reordered Columns" = Table.ReorderColumns(#"Changed Type",{"event_date", "event_timestamp", "event_name", "user_pseudo_id", "ga_session_id", "engagement_time_msec", "page_location"}),

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HCL Website Traffic Intelligence — Analytics Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F3D2B'/%3E%3Cpath d='M7 22l5-5 5 4 8-10' fill='none' stroke='%23E8DCC4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Executive SaaS Header -->
+    <header class="topbar" role="banner">
+      <div class="topbar-inner">
+        <div class="brand-block">
+          <div class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18" />
+              <path d="m7 15 4-4 4 3 5-7" />
+            </svg>
+          </div>
+          <div>
+            <div class="brand-title-row">
+              <h1 class="brand-title">HCL Website Traffic Intelligence</h1>
+              <span class="badge badge-disclaimer" title="Dataset source clarification">Public GA4 Sample</span>
+            </div>
+            <p id="page-subtitle" class="brand-subtitle">
+              What happened? &middot; 92-Day Daily Aggregate Scope (01 Nov 2020 – 31 Jan 2021)
+            </p>
+          </div>
+        </div>
+
+        <nav class="primary-nav" aria-label="Dashboard pages">
+          <button type="button" class="nav-tab is-active" data-page="traffic" aria-current="page">
+            Traffic Overview
+          </button>
+          <button type="button" class="nav-tab" data-page="behaviour">
+            User Behaviour
+          </button>
+          <button type="button" class="nav-tab" data-page="conversion">
+            Conversion Analysis
+          </button>
+        </nav>
+
+        <div class="scope-pill-box" id="scope-indicator" aria-live="polite">
+          <span class="scope-kicker">Dataset Scope</span>
+          <strong class="scope-value" id="scope-value">92-Day Daily Dataset</strong>
+        </div>
+      </div>
+
+      <!-- Polished Control & Filter Bar -->
+      <div class="filterbar" role="region" aria-label="Dashboard filters and active context">
+        <div class="filterbar-inner">
+          <div class="filter-controls" id="date-filter-group">
+            <span class="filter-group-heading">Date Range</span>
+            <label class="filter-field">
+              <span class="filter-label">From</span>
+              <input type="date" id="start-date" min="2020-11-01" max="2021-01-31" value="2020-11-01" />
+            </label>
+            <span class="filter-arrow" aria-hidden="true">&rarr;</span>
+            <label class="filter-field">
+              <span class="filter-label">To</span>
+              <input type="date" id="end-date" min="2020-11-01" max="2021-01-31" value="2021-01-31" />
+            </label>
+            <div class="filter-summary-pill" id="days-pill">
+              <span id="days-count-text">92 Days</span>
+            </div>
+          </div>
+
+          <div class="active-chips" id="active-chips" aria-live="polite"></div>
+
+          <div class="filter-actions">
+            <button type="button" id="reset-filters-btn" class="btn-reset" disabled>
+              Reset Filters
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Analytical Canvas -->
+    <main id="dashboard-main" class="main-canvas" tabindex="-1">
+      <div id="loading-state" class="loading-banner">Loading validated project data&hellip;</div>
+      <div id="view-container" class="view-container" hidden></div>
+    </main>
+
+    <!-- Persistent Analytical Disclaimer Footer -->
+    <footer class="footer-bar" role="contentinfo">
+      <div class="footer-inner">
+        <p class="footer-disclaimer">
+          <strong>Data Disclaimer:</strong> Public Google GA4 sample dataset &mdash; not actual HCL website data.
+          Daily Users &amp; Daily Sessions are sums of daily distinct counts (not period-wide unique counts).
+          Event-level sample covers <strong>01 Nov 2020 only</strong> and is kept independent of the 92-day daily dataset.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Shared Interactive Floating Tooltip -->
+  <div id="chart-tooltip" class="chart-tooltip" role="tooltip" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -56,6 +56,7 @@ HCL-Website-Traffic-Analysis/
 │   ├── data_quality_report.md
 │   ├── insights.md
 │   ├── kpi_definitions.md
+│   ├── powerbi_dashboard_design.md
 │   └── problem_statement.md
 │
 ├── oracle_sql/
@@ -71,6 +72,14 @@ HCL-Website-Traffic-Analysis/
 │   ├── HCL_Website_Traffic_Analysis.pbix
 │   ├── HCL_Website_Traffic_Analysis.Report/
 │   └── HCL_Website_Traffic_Analysis.SemanticModel/
+│
+├── web_dashboard/
+│   ├── index.html
+│   ├── css/styles.css
+│   ├── js/ (app.js, charts.js, views.js)
+│   ├── data/dashboard_data.json
+│   ├── build_data.py
+│   └── serve.py
 │
 ├── python/
 │   ├── data_cleaning.py
@@ -137,7 +146,7 @@ The intended dashboard structure consists of three analytical pages:
 ### Clone the Repository
 
 ```bash
-git clone git clone https://github.com/shrey0411abes/HCL-Website-Traffic-Analysis.git
+git clone https://github.com/shrey0411abes/HCL-Website-Traffic-Analysis.git
 cd HCL-Website-Traffic-Analysis
 ```
 
@@ -163,14 +172,35 @@ pip install -r requirements.txt
 
 - Explore Python scripts in the `python/` directory.
 - Review SQL queries in the `oracle_sql/` directory.
-- Open the Power BI `.pbix` file using Power BI Desktop.
+- Open the Power BI `.pbix`/`.pbip` file using Power BI Desktop.
+- Launch the interactive web dashboard locally:
+
+```bash
+python web_dashboard/serve.py
+```
+
+Then open `http://127.0.0.1:8050` in your browser.
 - Refer to the `documentation/` directory for analytical documentation.
+
+## Key Validated Metrics Summary
+
+### 92-Day Daily Aggregate (`daily_website_traffic`, 1 Nov 2020 – 31 Jan 2021)
+- **Total Events:** 4,295,584 (Avg 46,691.1 / day)
+- **Total Page Views:** 1,350,428 (Avg 14,678.6 / day)
+- **Total Users (Daily Sum):** 319,066 (Avg 3,468.1 / day) — *sum of daily unique users, not period-wide distinct users*
+- **Total Sessions (Daily Sum):** 360,974 (Avg 3,923.6 / day) — *sum of daily unique sessions, not period-wide distinct sessions*
+
+### 1-Day Event-Level Sample (`event_level_sample`, 1 Nov 2020 Only)
+- **Sample Events:** 31,272 | **Distinct Users:** 2,365 | **Original GA4 Sessions:** 2,625 | **Reconstructed Sessions (30-min):** 2,592
+- **Single-Page Session Rate:** 57.10% on GA4 sessions (1,499 / 2,625; not official GA4 bounce rate) | 57.06% on reconstructed sessions (1,479 / 2,592)
+- **Conversion Event-Presence Anomaly:** `add_to_cart` appears in 1 session (4 events) vs `begin_checkout` in 95 sessions (127 events), indicating a potential tracking/instrumentation inconsistency rather than proven checkout failure.
 
 ## Project Status
 
-The Python cleaning, sessionisation, and KPI analysis work has been completed and tested. Oracle table creation, SQL analysis, and analytical views have also been completed and verified.
-
-Power BI data import and project setup have been completed. Dashboard development and documentation are part of the remaining work.
+- **Python (`python/`):** Data cleaning, 30-minute sessionisation, and KPI calculation scripts completed and verified against `data/`.
+- **Oracle SQL (`oracle_sql/`):** Table DDL, analytical queries, and 4 reusable analytical views (`vw_daily_traffic`, `vw_session_metrics`, `vw_bounce_summary`, `vw_conversion_funnel`) completed as project SQL artifacts.
+- **Power BI (`powerbi/`):** PBIP semantic model (31 analytical DAX measures + 5 UI/dynamic-context helper measures across the two intentionally unlinked tables), custom theme (`HCL_Analytics_Theme.json`), and 3-page PBIR dashboard (`Traffic Overview`, `User Behaviour`, `Conversion Analysis`) implemented. Open `powerbi/HCL_Website_Traffic_Analysis.pbip` in Power BI Desktop to visually verify, refresh, and save updates into `.pbix`.
+- **Documentation (`documentation/`):** Problem statement, KPI definitions, data quality report, analytical insights, and Power BI dashboard design specification completed.
 
 ## Author
 
